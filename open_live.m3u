@@ -1,219 +1,285 @@
-#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 group-title="Беларусь",STV (Belarus) (720p)
-#EXTGRP:Беларусь
-http://86.57.147.236/HLS/ctvby/playlist.m3u8
-#EXTINF:-1 group-title="Детские",13 Kids (1080p)
-#EXTGRP:Детские
-https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
-#EXTINF:-1 group-title="Детские",3ABN Kids (720p)
-#EXTGRP:Детские
-https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-#EXTINF:-1 group-title="Детские",A+ Kids
-#EXTGRP:Детские
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские",ANTENNA Cartoons
-#EXTGRP:Детские
-https://live.antenna-tv.com/multfilmy/index.m3u8
-#EXTINF:-1 group-title="Детские",Baby Shark TV (1080p)
-#EXTGRP:Детские
-https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Детские",BabyFirst (720p)
-#EXTGRP:Детские
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-#EXTINF:-1 group-title="Детские",BeJoy.kids (1080p)
-#EXTGRP:Детские
-https://stream.paroledivita.org/bejoy.m3u8
-#EXTINF:-1 group-title="Детские",Cartoon Cartoons (720p)
-#EXTGRP:Детские
-https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
-#EXTINF:-1 group-title="Детские",Cartoon Classics (Russia)
-#EXTGRP:Детские
+#EXTM3U url-tvg="https://iptvx.one"
+#EXTINF:-1 group-title="Русскоязычные",Cartoon Classics (Russia)
+#EXTGRP:Русскоязычные
 http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 group-title="Детские",Cartoon Network (Pakistan)
-#EXTGRP:Детские
-https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
-#EXTINF:-1 group-title="Детские",Cartoon Network Asia HD (720p)
-#EXTGRP:Детские
-https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
-#EXTINF:-1 group-title="Детские",Cartoon Network CEE Bulgary
-#EXTGRP:Детские
-http://213.91.179.28:8000/play/a08g
-#EXTINF:-1 group-title="Детские",Cartoon Network CEE Czech Republic
-#EXTGRP:Детские
-http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Cartoonito (Italy) HD (720p)
-#EXTGRP:Детские
-https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
-#EXTINF:-1 group-title="Детские",Cartoonito Asia HD (720p)
-#EXTGRP:Детские
-http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
-#EXTINF:-1 group-title="Детские",Cartoonito CEE Bulgary
-#EXTGRP:Детские
-http://213.91.179.28:8000/play/a0c7
-#EXTINF:-1 group-title="Детские",Cartoonito CEE Czechia
-#EXTGRP:Детские
-http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Disney Channel (Bulgaria) (576i)
-#EXTGRP:Детские
-http://87.120.179.187:8000/play/a010
-#EXTINF:-1 group-title="Детские",Disney Junior (Czech Republic)
-#EXTGRP:Детские
-http://88.212.15.50/live/test_disney_junior/playlist.m3u8
-#EXTINF:-1 group-title="Детские",ERT Kids (1080p) [Geo-blocked]
-#EXTGRP:Детские
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
-#EXTINF:-1 group-title="Детские",Gametoon (720p)
-#EXTGRP:Детские
-https://webtvstream.bhtelecom.ba/gametoon.m3u8
-#EXTINF:-1 group-title="Детские",HappyKids (1080p)
-#EXTGRP:Детские
-https://dil9xdvretp0f.cloudfront.net/index.m3u8
-#EXTINF:-1 group-title="Детские",Junior (720p)
-#EXTGRP:Детские
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Kartoon Channel! (1080p)
-#EXTGRP:Детские
-https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Детские",KidsFlix (1080p) [Not 24/7]
-#EXTGRP:Детские
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-#EXTINF:-1 group-title="Детские",MeTV Toons
-#EXTGRP:Детские
-https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-#EXTINF:-1 group-title="Детские",Nick Jr Club [Geo-blocked]
-#EXTGRP:Детские
-https://i.mjh.nz/.r/10-nick-jr.m3u8
-#EXTINF:-1 group-title="Детские",Nick Jr. (Czech Republic)
-#EXTGRP:Детские
-http://88.212.15.50/live/test_nick_jr/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Nickelodeon (France) (720p)
-#EXTGRP:Детские
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Nickelodeon Junior (720p)
-#EXTGRP:Детские
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские",Nickelodeon Latin America (1080p)
-#EXTGRP:Детские
-http://181.78.79.131:8000/play/a0qm
-#EXTINF:-1 group-title="Детские",NickOnline Bob Esponja (720p) [Not 24/7]
-#EXTGRP:Детские
-https://bob.x1co.com.br/hls/stream.m3u8
-#EXTINF:-1 group-title="Детские",NickOnline HD (720p)
-#EXTGRP:Детские
-https://x1colegal.com/hls/stream.m3u8
-#EXTINF:-1 group-title="Детские",Nicktoons (France) (720p)
-#EXTGRP:Детские
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские",NickToons 90s [Geo-blocked]
-#EXTGRP:Детские
-https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
-#EXTINF:-1 group-title="Детские",Ninja Kidz TV (1080p)
-#EXTGRP:Детские
-https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Детские",ON Kids (720p)
-#EXTGRP:Детские
-https://freem3u.xyz/api/live/play.m3u8?vid=179
-#EXTINF:-1 group-title="Детские",ORF Kids (720p)
-#EXTGRP:Детские
-https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
-#EXTINF:-1 group-title="Детские",PBS Kids (720p)
-#EXTGRP:Детские
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 group-title="Детские",PBS Kids Alaska (1080p)
-#EXTGRP:Детские
-https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
-#EXTINF:-1 group-title="Детские",PBS Kids Hawaii (720p)
-#EXTGRP:Детские
-https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
-#EXTINF:-1 group-title="Детские",PBS Kids Mountain (1080p)
-#EXTGRP:Детские
-https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
-#EXTINF:-1 group-title="Детские",PBS Kids Pacific (1080p)
-#EXTGRP:Детские
-https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
-#EXTINF:-1 group-title="Детские",Persiana Junior
-#EXTGRP:Детские
-https://junhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Детские",Sat 7 Kids (1080p)
-#EXTGRP:Детские
-https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Детские",Spacetoon Arabic (576p)
-#EXTGRP:Детские
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1 group-title="Детские",Spacetoon Turkey (720p) [Not 24/7]
-#EXTGRP:Детские
-https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
-#EXTINF:-1 group-title="Детские",TG Junior (720p)
-#EXTGRP:Детские
-https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
-#EXTINF:-1 group-title="Детские",Tooncast Brasil
-#EXTGRP:Детские
-https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
-#EXTINF:-1 group-title="Детские",TV2 Kids
-#EXTGRP:Детские
-http://88.212.7.14/live/tv2_kids/index.m3u8
-#EXTINF:-1 group-title="Детские",TVOKids (720p)
-#EXTGRP:Детские
-https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
-#EXTINF:-1 group-title="Детские",Watch it KID! (720p)
-#EXTGRP:Детские
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
-#EXTINF:-1 group-title="Детские",Xtrema Cartoons
-#EXTGRP:Детские
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 group-title="Кино",30A Georgia Hollywood Review (720p)
-#EXTGRP:Кино
-https://30a-tv.com/gh.m3u8
-#EXTINF:-1 group-title="Кино",AMC (1080p)
-#EXTGRP:Кино
-https://amchls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Кино",AMC en Espanol (1080p)
-#EXTGRP:Кино
-https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Кино",ANTENNA 2000s Movies
-#EXTGRP:Кино
-https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 group-title="Кино",ANTENNA Disaster Movies
-#EXTGRP:Кино
-https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 group-title="Кино",ANTENNA Horror Comedy
-#EXTGRP:Кино
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
-#EXTINF:-1 group-title="Кино",AXN Spin (576i)
-#EXTGRP:Кино
-https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 group-title="Кино",AXN White (United States) Czech Republic
-#EXTGRP:Кино
-http://88.212.15.50/live/test_white/playlist.m3u8
-#EXTINF:-1 group-title="Кино",FilmUADrama
-#EXTGRP:Кино
-https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Кино",FreeTV Comedy
-#EXTGRP:Кино
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Кино",FreeTV Comedy 2
-#EXTGRP:Кино
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Кино",Khushboo Bangla (720p)
-#EXTGRP:Кино
-https://cdn.pishow.tv/ott/live/1473/master.m3u8
-#EXTINF:-1 group-title="Кино",Movie Music by Stingray (1080p)
-#EXTGRP:Кино
-https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Кино",Star Cinema
-#EXTGRP:Кино
-https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Кино",Stories by AMC (1080p)
-#EXTGRP:Кино
-https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Кино",TV1000 Russian Kino Global
-#EXTGRP:Кино
+#EXTINF:-1 group-title="Русскоязычные",CGTN Russian (1080p)
+#EXTGRP:Русскоязычные
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Channel 10 (Russia) (576i)
+#EXTGRP:Русскоязычные
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
+#EXTINF:-1 group-title="Русскоязычные",Channel One (Russia) Europa (1080p)
+#EXTGRP:Русскоязычные
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",DW Russian (1080p)
+#EXTGRP:Русскоязычные
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 group-title="Русскоязычные",First Music Channel Russia (1080p)
+#EXTGRP:Русскоязычные
+http://rtmp.one.by:2300
+#EXTINF:-1 group-title="Русскоязычные",Radio 1 (Russia) (720p) [Geo-blocked]
+#EXTGRP:Русскоязычные
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
+#EXTINF:-1 group-title="Русскоязычные",RT Documentary Russian (1080p)
+#EXTGRP:Русскоязычные
+https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +1 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +2 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +3 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +4 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +5 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +6 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +7 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +8 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-1 +9 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-24 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-K +2 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-K +4 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-K +7 (1080p)
+#EXTGRP:Русскоязычные
+https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Russia-K HD (1080p)
+#EXTGRP:Русскоязычные
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",STV (Belarus) (720p)
+#EXTGRP:Русскоязычные
+http://86.57.147.236/HLS/ctvby/playlist.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Telecafe (Russia) (720p)
+#EXTGRP:Русскоязычные
+https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+#EXTINF:-1 group-title="Русскоязычные",TV1000 Russian Kino Global
+#EXTGRP:Русскоязычные
 http://213.91.179.28:8000/play/a0bx
-#EXTINF:-1 group-title="Кино",Wayanad Vision Movies (720p)
-#EXTGRP:Кино
+#EXTINF:-1 group-title="Детские (Мир)",13 Kids (1080p)
+#EXTGRP:Детские (Мир)
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",3ABN Kids (720p)
+#EXTGRP:Детские (Мир)
+https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",A+ Kids
+#EXTGRP:Детские (Мир)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",ANTENNA Cartoons
+#EXTGRP:Детские (Мир)
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Baby Shark TV (1080p)
+#EXTGRP:Детские (Мир)
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",BabyFirst (720p)
+#EXTGRP:Детские (Мир)
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",BeJoy.kids (1080p)
+#EXTGRP:Детские (Мир)
+https://stream.paroledivita.org/bejoy.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoon Cartoons (720p)
+#EXTGRP:Детские (Мир)
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoon Network (Pakistan)
+#EXTGRP:Детские (Мир)
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoon Network Asia HD (720p)
+#EXTGRP:Детские (Мир)
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoon Network CEE Bulgary
+#EXTGRP:Детские (Мир)
+http://213.91.179.28:8000/play/a08g
+#EXTINF:-1 group-title="Детские (Мир)",Cartoon Network CEE Czech Republic
+#EXTGRP:Детские (Мир)
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoonito (Italy) HD (720p)
+#EXTGRP:Детские (Мир)
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoonito Asia HD (720p)
+#EXTGRP:Детские (Мир)
+http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Cartoonito CEE Bulgary
+#EXTGRP:Детские (Мир)
+http://213.91.179.28:8000/play/a0c7
+#EXTINF:-1 group-title="Детские (Мир)",Cartoonito CEE Czechia
+#EXTGRP:Детские (Мир)
+http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Disney Channel (Bulgaria) (576i)
+#EXTGRP:Детские (Мир)
+http://87.120.179.187:8000/play/a010
+#EXTINF:-1 group-title="Детские (Мир)",Disney Junior (Czech Republic)
+#EXTGRP:Детские (Мир)
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",ERT Kids (1080p) [Geo-blocked]
+#EXTGRP:Детские (Мир)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
+#EXTINF:-1 group-title="Детские (Мир)",Gametoon (720p)
+#EXTGRP:Детские (Мир)
+https://webtvstream.bhtelecom.ba/gametoon.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",HappyKids (1080p)
+#EXTGRP:Детские (Мир)
+https://dil9xdvretp0f.cloudfront.net/index.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Junior (720p)
+#EXTGRP:Детские (Мир)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Kartoon Channel! (1080p)
+#EXTGRP:Детские (Мир)
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",KidsFlix (1080p) [Not 24/7]
+#EXTGRP:Детские (Мир)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 group-title="Детские (Мир)",MeTV Toons
+#EXTGRP:Детские (Мир)
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nick Jr Club [Geo-blocked]
+#EXTGRP:Детские (Мир)
+https://i.mjh.nz/.r/10-nick-jr.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nick Jr. (Czech Republic)
+#EXTGRP:Детские (Мир)
+http://88.212.15.50/live/test_nick_jr/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nickelodeon (France) (720p)
+#EXTGRP:Детские (Мир)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nickelodeon Junior (720p)
+#EXTGRP:Детские (Мир)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nickelodeon Latin America (1080p)
+#EXTGRP:Детские (Мир)
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 group-title="Детские (Мир)",NickOnline Bob Esponja (720p) [Not 24/7]
+#EXTGRP:Детские (Мир)
+https://bob.x1co.com.br/hls/stream.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",NickOnline HD (720p)
+#EXTGRP:Детские (Мир)
+https://x1colegal.com/hls/stream.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Nicktoons (France) (720p)
+#EXTGRP:Детские (Мир)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",NickToons 90s [Geo-blocked]
+#EXTGRP:Детские (Мир)
+https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Ninja Kidz TV (1080p)
+#EXTGRP:Детские (Мир)
+https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",ON Kids (720p)
+#EXTGRP:Детские (Мир)
+https://freem3u.xyz/api/live/play.m3u8?vid=179
+#EXTINF:-1 group-title="Детские (Мир)",ORF Kids (720p)
+#EXTGRP:Детские (Мир)
+https://web12.mdn.ors.at/orf/web12/qxa/manifest.mpd
+#EXTINF:-1 group-title="Детские (Мир)",PBS Kids (720p)
+#EXTGRP:Детские (Мир)
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",PBS Kids Alaska (1080p)
+#EXTGRP:Детские (Мир)
+https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",PBS Kids Hawaii (720p)
+#EXTGRP:Детские (Мир)
+https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",PBS Kids Mountain (1080p)
+#EXTGRP:Детские (Мир)
+https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",PBS Kids Pacific (1080p)
+#EXTGRP:Детские (Мир)
+https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Persiana Junior
+#EXTGRP:Детские (Мир)
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Sat 7 Kids (1080p)
+#EXTGRP:Детские (Мир)
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Spacetoon Arabic (576p)
+#EXTGRP:Детские (Мир)
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Spacetoon Turkey (720p) [Not 24/7]
+#EXTGRP:Детские (Мир)
+https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",TG Junior (720p)
+#EXTGRP:Детские (Мир)
+https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Tooncast Brasil
+#EXTGRP:Детские (Мир)
+https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",TV2 Kids
+#EXTGRP:Детские (Мир)
+http://88.212.7.14/live/tv2_kids/index.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",TVOKids (720p)
+#EXTGRP:Детские (Мир)
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 group-title="Детские (Мир)",Watch it KID! (720p)
+#EXTGRP:Детские (Мир)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
+#EXTINF:-1 group-title="Детские (Мир)",Xtrema Cartoons
+#EXTGRP:Детские (Мир)
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",30A Georgia Hollywood Review (720p)
+#EXTGRP:Кино (Мир)
+https://30a-tv.com/gh.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",AMC (1080p)
+#EXTGRP:Кино (Мир)
+https://amchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",AMC en Espanol (1080p)
+#EXTGRP:Кино (Мир)
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",ANTENNA 2000s Movies
+#EXTGRP:Кино (Мир)
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",ANTENNA Disaster Movies
+#EXTGRP:Кино (Мир)
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",ANTENNA Horror Comedy
+#EXTGRP:Кино (Мир)
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",AXN Spin (576i)
+#EXTGRP:Кино (Мир)
+https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",AXN White (United States) Czech Republic
+#EXTGRP:Кино (Мир)
+http://88.212.15.50/live/test_white/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",FilmUADrama
+#EXTGRP:Кино (Мир)
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",FreeTV Comedy
+#EXTGRP:Кино (Мир)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",FreeTV Comedy 2
+#EXTGRP:Кино (Мир)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",Khushboo Bangla (720p)
+#EXTGRP:Кино (Мир)
+https://cdn.pishow.tv/ott/live/1473/master.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",Movie Music by Stingray (1080p)
+#EXTGRP:Кино (Мир)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",Star Cinema
+#EXTGRP:Кино (Мир)
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",Stories by AMC (1080p)
+#EXTGRP:Кино (Мир)
+https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Кино (Мир)",Wayanad Vision Movies (720p)
+#EXTGRP:Кино (Мир)
 https://online.wayanadvision.in/hls/wvmovies.m3u8
-#EXTINF:-1 group-title="Кино",Young Hollywood (720p)
-#EXTGRP:Кино
+#EXTINF:-1 group-title="Кино (Мир)",Young Hollywood (720p)
+#EXTGRP:Кино (Мир)
 https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",+MaisUm (720p)
 #EXTGRP:Мир / Зарубежные
@@ -515,24 +581,18 @@ http://74.91.26.218:82/live/cctv3hd.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Celeb TV UK (1080p)
 #EXTGRP:Мир / Зарубежные
 https://tv.phil.rocks/live/stream.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",CGTN Russian (1080p)
+#EXTINF:-1 group-title="Мир / Зарубежные",CG Entertainment (720p)
 #EXTGRP:Мир / Зарубежные
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Chamame TV
 #EXTGRP:Мир / Зарубежные
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Chandel TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Channel 10 (Russia) (576i)
-#EXTGRP:Мир / Зарубежные
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1 group-title="Мир / Зарубежные",Channel 5 International (576i)
 #EXTGRP:Мир / Зарубежные
 https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Channel One (Russia) Europa (1080p)
-#EXTGRP:Мир / Зарубежные
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Channel-16 (406p) [Not 24/7]
 #EXTGRP:Мир / Зарубежные
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
@@ -575,9 +635,15 @@ https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Company TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Concert Channel (720p)
+#EXTGRP:Мир / Зарубежные
+http://45.167.1.138:8000/play/a04i
 #EXTINF:-1 group-title="Мир / Зарубежные",Conecta TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://stream8.mexiserver.com:19360/conectatvx/conectatvx.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Court TV (1080p)
+#EXTGRP:Мир / Зарубежные
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Crime + Investigation (Romania)
 #EXTGRP:Мир / Зарубежные
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
@@ -656,9 +722,6 @@ https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Dvojka
 #EXTGRP:Мир / Зарубежные
 http://88.212.15.50/live/test_dvojka_25p/playlist.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",DW Russian (1080p)
-#EXTGRP:Мир / Зарубежные
-https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",E 24 (720p)
 #EXTGRP:Мир / Зарубежные
 https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8
@@ -695,6 +758,9 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.
 #EXTINF:-1 group-title="Мир / Зарубежные",Enterr 10 Bangla (720p)
 #EXTGRP:Мир / Зарубежные
 https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Entertainment Tonight (1080p)
+#EXTGRP:Мир / Зарубежные
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Eretz Nehederet
 #EXTGRP:Мир / Зарубежные
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8
@@ -704,6 +770,9 @@ https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Estacion Limache TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://v4.tustreaming.cl/limachemovil/index.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Estrella Games (1080p)
+#EXTGRP:Мир / Зарубежные
+https://estrella-games-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Estrella TV (1080p)
 #EXTGRP:Мир / Зарубежные
 https://estrellatv-oando.amagi.tv/playlist.m3u8
@@ -740,6 +809,9 @@ https://media.finest.tv/hls/live.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",FOMO
 #EXTGRP:Мир / Зарубежные
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",FORT TV (480p)
+#EXTGRP:Мир / Зарубежные
+https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",France 4 (1080p)
 #EXTGRP:Мир / Зарубежные
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
@@ -764,6 +836,9 @@ https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Galxy TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230
+#EXTINF:-1 group-title="Мир / Зарубежные",Game Show Network (720p) [Not 24/7]
+#EXTGRP:Мир / Зарубежные
+https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Gangaur TV (1080p)
 #EXTGRP:Мир / Зарубежные
 https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
@@ -782,6 +857,9 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 #EXTINF:-1 group-title="Мир / Зарубежные",GlobalWorldTV (720p)
 #EXTGRP:Мир / Зарубежные
 https://media.streambrothers.com:1936/8052/8052/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Great Entertainment Television (720p)
+#EXTGRP:Мир / Зарубежные
+https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Grit Xtra (1080p)
 #EXTGRP:Мир / Зарубежные
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-gritxtra-tablo/playlist.m3u8
@@ -1193,6 +1271,9 @@ https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 group-title="Мир / Зарубежные",Mr Bean Animated IT (1080p)
 #EXTGRP:Мир / Зарубежные
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",MRTV Entertainment
+#EXTGRP:Мир / Зарубежные
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",MRTV Farmer
 #EXTGRP:Мир / Зарубежные
 https://mrtvott.com/cache/MRTV-FARMER/master.m3u8
@@ -1502,6 +1583,9 @@ https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",RSV Honduras (720p)
 #EXTGRP:Мир / Зарубежные
 https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",RT Balkan (1080p)
+#EXTGRP:Мир / Зарубежные
+https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",RTG int.
 #EXTGRP:Мир / Зарубежные
 http://213.91.179.28:8000/play/a0bw
@@ -1523,51 +1607,12 @@ https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",RTVi US (1080p)
 #EXTGRP:Мир / Зарубежные
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",RU.TV (1080p)
+#EXTGRP:Мир / Зарубежные
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
 #EXTINF:-1 group-title="Мир / Зарубежные",Rupasi Bangla (720p)
 #EXTGRP:Мир / Зарубежные
 https://cdn.pishow.tv/ott/live/1039/master.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +1 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +2 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +3 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +4 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +5 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +6 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +7 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +8 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-1 +9 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-24 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-K +2 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-K +4 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-K +7 (1080p)
-#EXTGRP:Мир / Зарубежные
-https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Russia-K HD (1080p)
-#EXTGRP:Мир / Зарубежные
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",RZD TV (1080p) [Geo-blocked]
 #EXTGRP:Мир / Зарубежные
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
@@ -1685,6 +1730,9 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 #EXTINF:-1 group-title="Мир / Зарубежные",Star Pravah HD (720p)
 #EXTGRP:Мир / Зарубежные
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",Start Triumf (1080p)
+#EXTGRP:Мир / Зарубежные
+https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Stingray Cityscapes (1080p)
 #EXTGRP:Мир / Зарубежные
 https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
@@ -1790,9 +1838,6 @@ https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Tele Zoukla
 #EXTGRP:Мир / Зарубежные
 https://vdo.pro-fhi.net:3228/stream/play.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Telecafe (Russia) (720p)
-#EXTGRP:Мир / Зарубежные
-https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",TeleDom
 #EXTGRP:Мир / Зарубежные
 https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
@@ -1826,6 +1871,9 @@ https://tezaurtv.md/stream/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",The Explorers (1080p)
 #EXTGRP:Мир / Зарубежные
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",The Graham Norton Show (1080p)
+#EXTGRP:Мир / Зарубежные
+https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",The Nest (1080p)
 #EXTGRP:Мир / Зарубежные
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
@@ -1871,6 +1919,15 @@ https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",TraLaLa TV
 #EXTGRP:Мир / Зарубежные
 https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",TRT Cocuk (1440p)
+#EXTGRP:Мир / Зарубежные
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",TRT Diyanet Cocuk (720p)
+#EXTGRP:Мир / Зарубежные
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",TRT Muzik (720p)
+#EXTGRP:Мир / Зарубежные
+https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Tsargrad TV (1080p) [Geo-blocked]
 #EXTGRP:Мир / Зарубежные
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?e=2070278263&s=is_mLq_kjPYLsOJ4qj85tw&scheme=https
@@ -2036,6 +2093,9 @@ https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Wipeout Xtra (1080p)
 #EXTGRP:Мир / Зарубежные
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",World Entertainment TV 42
+#EXTGRP:Мир / Зарубежные
+http://3bb.engatetv.com:25461/hstn/line/147
 #EXTINF:-1 group-title="Мир / Зарубежные",WOX TV (1080p)
 #EXTGRP:Мир / Зарубежные
 https://www.woxtv.net/senal/woxtv.m3u8
@@ -2075,801 +2135,741 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",ZooMoo (1080p)
 #EXTGRP:Мир / Зарубежные
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",30A Music (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",30A Music (720p)
+#EXTGRP:Музыка (Мир)
 https://30a-tv.com/music.m3u8
-#EXTINF:-1 group-title="Музыка",4 Music
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",4 Music
+#EXTGRP:Музыка (Мир)
 https://musichls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Музыка",7S Music (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",7S Music (576p)
+#EXTGRP:Музыка (Мир)
 https://cdn.pishow.tv/ott/live/1257/master.m3u8
-#EXTINF:-1 group-title="Музыка",98.1 Pearl FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",98.1 Pearl FM (720p)
+#EXTGRP:Музыка (Мир)
 https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
-#EXTINF:-1 group-title="Музыка",Alcance FM PLAY TV
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Alcance FM PLAY TV
+#EXTGRP:Музыка (Мир)
 https://video.wilohosting.com:19360/alcancefmtv/alcancefmtv.m3u8
-#EXTINF:-1 group-title="Музыка",Azahares Radiovisual Multimedia (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Azahares Radiovisual Multimedia (720p)
+#EXTGRP:Музыка (Мир)
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",B4U Music (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",B4U Music (576p)
+#EXTGRP:Музыка (Мир)
 http://163.61.226.31:9981/stream/channelid/494430938?profile=pass
-#EXTINF:-1 group-title="Музыка",Beats Radio (480p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Beats Radio (480p)
+#EXTGRP:Музыка (Мир)
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
-#EXTINF:-1 group-title="Музыка",Best of Dance TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Best of Dance TV (1080p)
+#EXTGRP:Музыка (Мир)
 https://m1b2.worldcast.tv/dancetelevisionone/dancetelevisionone.m3u8
-#EXTINF:-1 group-title="Музыка",BPX TV Radio (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",BPX TV Radio (720p)
+#EXTGRP:Музыка (Мир)
 https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",California Music Channel (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",California Music Channel (1080p)
+#EXTGRP:Музыка (Мир)
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Claro Musica TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Claro Musica TV (1080p)
+#EXTGRP:Музыка (Мир)
 http://45.171.64.30:6060/play/a010
-#EXTINF:-1 group-title="Музыка",Clubbing TV UK (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Clubbing TV UK (720p)
+#EXTGRP:Музыка (Мир)
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Dance FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Dance FM (720p)
+#EXTGRP:Музыка (Мир)
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Dance Television (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Dance Television (1080p)
+#EXTGRP:Музыка (Мир)
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
-#EXTINF:-1 group-title="Музыка",DanceHits80
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DanceHits80
+#EXTGRP:Музыка (Мир)
 http://dancehits80.denvs.ru:8080/index.m3u8
-#EXTINF:-1 group-title="Музыка",DanceTV Algorhythm (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DanceTV Algorhythm (1080p)
+#EXTGRP:Музыка (Мир)
 https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
-#EXTINF:-1 group-title="Музыка",DanceTV Deep House District (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DanceTV Deep House District (1080p)
+#EXTGRP:Музыка (Мир)
 https://m1b2.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
-#EXTINF:-1 group-title="Музыка",DanceTV House Floor (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DanceTV House Floor (1080p)
+#EXTGRP:Музыка (Мир)
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
-#EXTINF:-1 group-title="Музыка",DanceTV Techno Warehouse (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DanceTV Techno Warehouse (1080p)
+#EXTGRP:Музыка (Мир)
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:-1 group-title="Музыка",Deluxe Dance (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Deluxe Dance (1080p)
+#EXTGRP:Музыка (Мир)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-#EXTINF:-1 group-title="Музыка",Deluxe Music (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Deluxe Music (720p)
+#EXTGRP:Музыка (Мир)
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 group-title="Музыка",DG:Radio (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DG:Radio (1080p)
+#EXTGRP:Музыка (Мир)
 https://mdn.dg.church/683c0cb036885-1/index.m3u8
-#EXTINF:-1 group-title="Музыка",Dhoom Music (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Dhoom Music (720p)
+#EXTGRP:Музыка (Мир)
 https://cdn.pishow.tv/ott/live/1456/master.m3u8
-#EXTINF:-1 group-title="Музыка",DreamTV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",DreamTV (1080p)
+#EXTGRP:Музыка (Мир)
 https://cdn4.skygo.mn/live/disk1/Dreambox/DASH-FTA/Dreambox.mpd
-#EXTINF:-1 group-title="Музыка",Ecua Stereo Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Ecua Stereo Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8
-#EXTINF:-1 group-title="Музыка",El Radio 9090 FM (480p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",El Radio 9090 FM (480p)
+#EXTGRP:Музыка (Мир)
 https://9090video.mobtada.com/hls/stream.m3u8
-#EXTINF:-1 group-title="Музыка",Ellinikos FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Ellinikos FM (720p)
+#EXTGRP:Музыка (Мир)
 https://rtmp.win:3603/live/ellinikosfmlive.m3u8
-#EXTINF:-1 group-title="Музыка",ETV Music (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",ETV Music (1080p)
+#EXTGRP:Музыка (Мир)
 https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#EXTINF:-1 group-title="Музыка",Fame95 FM (614p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Fame95 FM (614p)
+#EXTGRP:Музыка (Мир)
 https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 group-title="Музыка",First Music Channel (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",First Music Channel (1080p)
+#EXTGRP:Музыка (Мир)
 http://rtmp.one.by:1300
-#EXTINF:-1 group-title="Музыка",First Music Channel Russia (1080p)
-#EXTGRP:Музыка
-http://rtmp.one.by:2300
-#EXTINF:-1 group-title="Музыка",Folx Music Television
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Folx Music Television
+#EXTGRP:Музыка (Мир)
 https://folxapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Музыка",Gigant FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Gigant FM (720p)
+#EXTGRP:Музыка (Мир)
 https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8
-#EXTINF:-1 group-title="Музыка",Heart Radio Aruba
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Heart Radio Aruba
+#EXTGRP:Музыка (Мир)
 https://live2.tensila.com/heart-v-1.heartar/hls/live/mystream.m3u8
-#EXTINF:-1 group-title="Музыка",Hit FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Hit FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Hit Mix Music
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Hit Mix Music
+#EXTGRP:Музыка (Мир)
 http://213.91.179.28:8000/play/a0cl
-#EXTINF:-1 group-title="Музыка",Hitradio O3 (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Hitradio O3 (720p)
+#EXTGRP:Музыка (Мир)
 https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
-#EXTINF:-1 group-title="Музыка",Hype Radio TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Hype Radio TV (1080p)
+#EXTGRP:Музыка (Мир)
 https://stream.hyperadio.nl/tv/master.m3u8
-#EXTINF:-1 group-title="Музыка",IDJTV (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",IDJTV (576p)
+#EXTGRP:Музыка (Мир)
 https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
-#EXTINF:-1 group-title="Музыка",Imagen FM 105.1 (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Imagen FM 105.1 (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://streaming.imagenfm105-1.com/hls/stream.m3u8
-#EXTINF:-1 group-title="Музыка",Impact TV Dance (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Impact TV Dance (1080p)
+#EXTGRP:Музыка (Мир)
 https://online.tvimpact.live/hls/dancetv.m3u8
-#EXTINF:-1 group-title="Музыка",JapanimTV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",JapanimTV (1080p)
+#EXTGRP:Музыка (Мир)
 https://foxkidstv.be:3369/stream/play.m3u8
-#EXTINF:-1 group-title="Музыка",JRTV Jarviradio (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",JRTV Jarviradio (720p)
+#EXTGRP:Музыка (Мир)
 https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
-#EXTINF:-1 group-title="Музыка",KpopTV Play (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",KpopTV Play (720p)
+#EXTGRP:Музыка (Мир)
 https://live.kpoptv.top/cdn/index.m3u8
-#EXTINF:-1 group-title="Музыка",Kral Pop TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Kral Pop TV (720p)
+#EXTGRP:Музыка (Мир)
 https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web
-#EXTINF:-1 group-title="Музыка",La Morada Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",La Morada Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://movil.ejeserver.com/live/lamoradatv.m3u8
-#EXTINF:-1 group-title="Музыка",La Potente Radio TV
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",La Potente Radio TV
+#EXTGRP:Музыка (Мир)
 https://latamvdo.com:3626/hybrid/play.m3u8
-#EXTINF:-1 group-title="Музыка",Live99FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Live99FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://media.streambrothers.com:1936/8014/8014/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Los Angeles TV Radio
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Los Angeles TV Radio
+#EXTGRP:Музыка (Мир)
 https://stmv6.voxtvhd.com.br/losangeles/losangeles/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",M6 Music (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",M6 Music (1080p)
+#EXTGRP:Музыка (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Mas FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Mas FM (720p)
+#EXTGRP:Музыка (Мир)
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
-#EXTINF:-1 group-title="Музыка",MasMusica FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",MasMusica FM (720p)
+#EXTGRP:Музыка (Мир)
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 group-title="Музыка",MBC FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",MBC FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
-#EXTINF:-1 group-title="Музыка",Mel Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Mel Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8
-#EXTINF:-1 group-title="Музыка",Millenium 109 FM
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Millenium 109 FM
+#EXTGRP:Музыка (Мир)
 https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
-#EXTINF:-1 group-title="Музыка",Mosaique FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Mosaique FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
-#EXTINF:-1 group-title="Музыка",MTV (France) (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",MTV (France) (720p)
+#EXTGRP:Музыка (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Music Box Classic
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music Box Classic
+#EXTGRP:Музыка (Мир)
 http://88.212.15.50/live/mb_classic/index.m3u8
-#EXTINF:-1 group-title="Музыка",Music Box Dance
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music Box Dance
+#EXTGRP:Музыка (Мир)
 http://88.212.15.50/live/mb_dance/index.m3u8
-#EXTINF:-1 group-title="Музыка",Music Box Hits
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music Box Hits
+#EXTGRP:Музыка (Мир)
 http://88.212.15.50/live/mb_hits/index.m3u8
-#EXTINF:-1 group-title="Музыка",Music Box SD (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music Box SD (720p)
+#EXTGRP:Музыка (Мир)
 http://antm.dynu.net:14285/rtp/232.84.3.144:9588
-#EXTINF:-1 group-title="Музыка",Music Box Sexy
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music Box Sexy
+#EXTGRP:Музыка (Мир)
 http://88.212.15.50/live/mb_sexy/index.m3u8
-#EXTINF:-1 group-title="Музыка",Music IL (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Music IL (720p)
+#EXTGRP:Музыка (Мир)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",NASHE Music (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",NASHE Music (720p)
+#EXTGRP:Музыка (Мир)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/nashemus-abr/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",NEW K-POP (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",NEW K-POP (1080p)
+#EXTGRP:Музыка (Мир)
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
-#EXTINF:-1 group-title="Музыка",NOW Rock (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",NOW Rock (1080p)
+#EXTGRP:Музыка (Мир)
 https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",ON FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",ON FM (720p)
+#EXTGRP:Музыка (Мир)
 https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",ON Music (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",ON Music (1080p)
+#EXTGRP:Музыка (Мир)
 https://freem3u.xyz/api/live/play.m3u8?vid=185
-#EXTINF:-1 group-title="Музыка",One Music Television
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",One Music Television
+#EXTGRP:Музыка (Мир)
 https://oneapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Музыка",OneFM (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",OneFM (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",PalMundo FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",PalMundo FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8
-#EXTINF:-1 group-title="Музыка",Panorama FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Panorama FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
-#EXTINF:-1 group-title="Музыка",Patagonia Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Patagonia Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Pequeradio (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Pequeradio (1080p)
+#EXTGRP:Музыка (Мир)
 https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8
-#EXTINF:-1 group-title="Музыка",Pet Club TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Pet Club TV (1080p)
+#EXTGRP:Музыка (Мир)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Planet 100.9 FM (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Planet 100.9 FM (1080p)
+#EXTGRP:Музыка (Мир)
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Power Max Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Power Max Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
-#EXTINF:-1 group-title="Музыка",PTC Music (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",PTC Music (720p)
+#EXTGRP:Музыка (Мир)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/index.m3u8
-#EXTINF:-1 group-title="Музыка",Radio 1 (Russia) (720p) [Geo-blocked]
-#EXTGRP:Музыка
-https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Alegria 98.5 FM
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Alegria 98.5 FM
+#EXTGRP:Музыка (Мир)
 https://video.compuwebecuador.com:3844/stream/play.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Chisinau (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Chisinau (576p)
+#EXTGRP:Музыка (Мир)
 https://radiochisinau.md/hls/RChisinau.m3u8
-#EXTINF:-1 group-title="Музыка",RADIO CLUB DJ TV
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",RADIO CLUB DJ TV
+#EXTGRP:Музыка (Мир)
 https://radioclubdj.pro/stream/tv.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Conexion Web TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Conexion Web TV (720p)
+#EXTGRP:Музыка (Мир)
 https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Duna (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Duna (720p)
+#EXTGRP:Музыка (Мир)
 https://mdstrm.com/live-stream-playlist/67ed8a8d6db4af9a0188555c.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Edelweiss (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Edelweiss (720p)
+#EXTGRP:Музыка (Мир)
 https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Fantastica 98.9 FM Tulcan (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Fantastica 98.9 FM Tulcan (1080p)
+#EXTGRP:Музыка (Мир)
 http://190.107.232.9:8082/livestream/stream.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Fx Net (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Fx Net (720p)
+#EXTGRP:Музыка (Мир)
 https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Hit FM TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Hit FM TV (720p)
+#EXTGRP:Музыка (Мир)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Ideal (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Ideal (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://www.idealfm104-7.com/hls/0/stream.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Karolina TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Karolina TV (720p)
+#EXTGRP:Музыка (Мир)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
-#EXTINF:-1 group-title="Музыка",Radio La Kalle 96.9 FM Bogota (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio La Kalle 96.9 FM Bogota (720p)
+#EXTGRP:Музыка (Мир)
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Lola TV (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Lola TV (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/7c3ea8d3-49dc-4e1b-8b1e-dc6fab71f5cf/0.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Master (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Master (720p)
+#EXTGRP:Музыка (Мир)
 https://videoserver.tmcreativos.com:19360/radiomaster/radiomaster.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Moldova Muzical
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Moldova Muzical
+#EXTGRP:Музыка (Мир)
 https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Moldova Tineret (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Moldova Tineret (1080p)
+#EXTGRP:Музыка (Мир)
 https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Online EC (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Online EC (720p)
+#EXTGRP:Музыка (Мир)
 https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Piter Pan TV (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Piter Pan TV (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Pudahuel (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Pudahuel (720p)
+#EXTGRP:Музыка (Мир)
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Realpolitik (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Realpolitik (720p)
+#EXTGRP:Музыка (Мир)
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Rocafuerte TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Rocafuerte TV (1080p)
+#EXTGRP:Музыка (Мир)
 https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Romania 3Net (480p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Romania 3Net (480p)
+#EXTGRP:Музыка (Мир)
 https://media.3netmedia.ro/hls/stream.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Romania Iasi (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Romania Iasi (576p)
+#EXTGRP:Музыка (Мир)
 https://stream3.srr.ro/live/radio-iasi/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Romania Targu Mures (576p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Romania Targu Mures (576p)
+#EXTGRP:Музыка (Мир)
 https://stream3.srr.ro/live/radio-muresr/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Rossii (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Rossii (720p)
+#EXTGRP:Музыка (Мир)
 https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8
-#EXTINF:-1 group-title="Музыка",Radio San Cristobal 88.7 FM
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio San Cristobal 88.7 FM
+#EXTGRP:Музыка (Мир)
 https://video.wilohosting.com:19360/sancristobalfm/sancristobalfm.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Tele Hit (480p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Tele Hit (480p)
+#EXTGRP:Музыка (Мир)
 https://59d39900ebfb8.streamlock.net/RadioTelehit/RadioTelehit/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Radio Tropical (480p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio Tropical (480p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://videoserver.tmcreativos.com:19360/raditropical/raditropical.m3u8
-#EXTINF:-1 group-title="Музыка",Radio ZU (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Radio ZU (720p)
+#EXTGRP:Музыка (Мир)
 https://stream1.antenaplay.ro/zurtv/zurtv/chunklist.m3u8
-#EXTINF:-1 group-title="Музыка",Real Music TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Real Music TV (720p)
+#EXTGRP:Музыка (Мир)
 https://webtv.topwebhost.gr:3302/stream/play.m3u8
-#EXTINF:-1 group-title="Музыка",Retromusica Television (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Retromusica Television (720p)
+#EXTGRP:Музыка (Мир)
 https://vdochile.com:3864/stream/play.m3u8
-#EXTINF:-1 group-title="Музыка",Rock TV (Romania) (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Rock TV (Romania) (720p)
+#EXTGRP:Музыка (Мир)
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
-#EXTINF:-1 group-title="Музыка",Romantic FM (576i)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Romantic FM (576i)
+#EXTGRP:Музыка (Мир)
 https://stream1.antenaplay.ro/zurtv/rfmprem/chunklist.m3u8
-#EXTINF:-1 group-title="Музыка",Rotana Music
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Rotana Music
+#EXTGRP:Музыка (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",RU.TV (1080p)
-#EXTGRP:Музыка
-https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
-#EXTINF:-1 group-title="Музыка",Salsa Latina FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Salsa Latina FM (720p)
+#EXTGRP:Музыка (Мир)
 https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
-#EXTINF:-1 group-title="Музыка",Smash Radio TT (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Smash Radio TT (720p)
+#EXTGRP:Музыка (Мир)
 https://nginx.smashradiott.com/hls/program/master.m3u8
-#EXTINF:-1 group-title="Музыка",STAR RADIO SHOW TV (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",STAR RADIO SHOW TV (1080p)
+#EXTGRP:Музыка (Мир)
 https://novacasthd.com/hls/straradioshowtv/index.m3u8
-#EXTINF:-1 group-title="Музыка",Steelbird Music (720p) [Not 24/7]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Steelbird Music (720p) [Not 24/7]
+#EXTGRP:Музыка (Мир)
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Classic Rock (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Classic Rock (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray DJAZZ (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray DJAZZ (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Greatest Holiday Hits
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Greatest Holiday Hits
+#EXTGRP:Музыка (Мир)
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/54947915-6504-4548-aaef-eabd451f8607/1.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Holiday Hits (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Holiday Hits (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-155ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Pop Adult (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Pop Adult (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Rock Alternative (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Rock Alternative (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Today's K-Pop (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Today's K-Pop (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-317ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Stingray Today's Latin Pop (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Stingray Today's Latin Pop (1080p)
+#EXTGRP:Музыка (Мир)
 https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Музыка",Strana FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Strana FM (720p)
+#EXTGRP:Музыка (Мир)
 https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Super7FM
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Super7FM
+#EXTGRP:Музыка (Мир)
 https://stream.haislin.com/super7fm/index.m3u8
-#EXTINF:-1 group-title="Музыка",Supermusica TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Supermusica TV (720p)
+#EXTGRP:Музыка (Мир)
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:-1 group-title="Музыка",Tabbar Hits (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Tabbar Hits (1080p)
+#EXTGRP:Музыка (Мир)
 https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
-#EXTINF:-1 group-title="Музыка",TDI Radio TV (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",TDI Radio TV (720p)
+#EXTGRP:Музыка (Мир)
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
-#EXTINF:-1 group-title="Музыка",Tele7music (576i)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Tele7music (576i)
+#EXTGRP:Музыка (Мир)
 https://live.tele7music.ro/hls/stream/index.m3u8
-#EXTINF:-1 group-title="Музыка",Teleangol Radio (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Teleangol Radio (720p)
+#EXTGRP:Музыка (Мир)
 https://pantera1-100gb-cl-movistar.dps.live/teleangolradio/teleangolradio.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Tequila Music TV
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Tequila Music TV
+#EXTGRP:Музыка (Мир)
 https://stream.tequilamusic.net/hls/tequila_tv.m3u8
-#EXTINF:-1 group-title="Музыка",Today Radio (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Today Radio (720p)
+#EXTGRP:Музыка (Мир)
 https://stream.rtl.lu/data/live/tele/rtltodayradio/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Totalmusic (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Totalmusic (1080p)
+#EXTGRP:Музыка (Мир)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Музыка",Totalmusic 2000s (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Totalmusic 2000s (720p)
+#EXTGRP:Музыка (Мир)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Музыка",Totalmusic 80s (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Totalmusic 80s (720p)
+#EXTGRP:Музыка (Мир)
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 group-title="Музыка",Vantage Rock (720p) [Geo-blocked]
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Vantage Rock (720p) [Geo-blocked]
+#EXTGRP:Музыка (Мир)
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-#EXTINF:-1 group-title="Музыка",Vesti FM (720p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Vesti FM (720p)
+#EXTGRP:Музыка (Мир)
 https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8
-#EXTINF:-1 group-title="Музыка",Vevo Pop (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Vevo Pop (1080p)
+#EXTGRP:Музыка (Мир)
 https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",Wavez FM
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Wavez FM
+#EXTGRP:Музыка (Мир)
 https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",YRF Music (1080p)
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",YRF Music (1080p)
+#EXTGRP:Музыка (Мир)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-#EXTINF:-1 group-title="Музыка",YRF Music Nepal
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",YRF Music Nepal
+#EXTGRP:Музыка (Мир)
 https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
-#EXTINF:-1 group-title="Музыка",Zwei Music Television
-#EXTGRP:Музыка
+#EXTINF:-1 group-title="Музыка (Мир)",Zwei Music Television
+#EXTGRP:Музыка (Мир)
 https://zweiapp.b-cdn.net/1080p/index.m3u8
-#EXTINF:-1 group-title="Новости",100% NEWS (576p)
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",100% NEWS (576p)
+#EXTGRP:Новости (Мир)
 http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
-#EXTINF:-1 group-title="Новости",BBC Earth Czechia
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",BBC Earth Czechia
+#EXTGRP:Новости (Мир)
 http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Новости",BBC Earth Hungary
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",BBC Earth Hungary
+#EXTGRP:Новости (Мир)
 http://88.212.7.14/live/bbce_hun/index.m3u8
-#EXTINF:-1 group-title="Новости",BBC Earth US (1080p)
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",BBC Earth US (1080p)
+#EXTGRP:Новости (Мир)
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1 group-title="Новости",BBC First Turkiye
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",BBC First Turkiye
+#EXTGRP:Новости (Мир)
 http://88.212.7.14/live/bbc_first/index.m3u8
-#EXTINF:-1 group-title="Новости",Bloomberg Originals (1080p)
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",Bloomberg Originals (1080p)
+#EXTGRP:Новости (Мир)
 https://bloomberg.com/media-manifest/streams/qt.m3u8
-#EXTINF:-1 group-title="Новости",Concert Channel (720p)
-#EXTGRP:Новости
-http://45.167.1.138:8000/play/a04i
-#EXTINF:-1 group-title="Новости",Court TV (1080p)
-#EXTGRP:Новости
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8
-#EXTINF:-1 group-title="Новости",FORT TV (480p)
-#EXTGRP:Новости
-https://fort.co-works.org/memfs/87017643-274a-4bc0-a786-7767a0d159c2.m3u8
-#EXTINF:-1 group-title="Новости",HMI PROMZ NEWS (720p)
-#EXTGRP:Новости
+#EXTINF:-1 group-title="Новости (Мир)",HMI PROMZ NEWS (720p)
+#EXTGRP:Новости (Мир)
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
-#EXTINF:-1 group-title="Новости",RT Balkan (1080p)
-#EXTGRP:Новости
-https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8
-#EXTINF:-1 group-title="Новости",RT Documentary (1080p) [Geo-blocked]
-#EXTGRP:Новости
-https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
-#EXTINF:-1 group-title="Новости",RT Documentary Russian (1080p)
-#EXTGRP:Новости
-https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
-#EXTINF:-1 group-title="Новости",Start Triumf (1080p)
-#EXTGRP:Новости
-https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8
-#EXTINF:-1 group-title="Новости",TRT Cocuk (1440p)
-#EXTGRP:Новости
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Новости",TRT Diyanet Cocuk (720p)
-#EXTGRP:Новости
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Новости",TRT Muzik (720p)
-#EXTGRP:Новости
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="Познавательные",Asharq Discovery (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Asharq Discovery (1080p)
+#EXTGRP:Познавательные (Мир)
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Познавательные",Asharq Documentary (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Asharq Documentary (1080p)
+#EXTGRP:Познавательные (Мир)
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Познавательные",Autentic History (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Autentic History (1080p)
+#EXTGRP:Познавательные (Мир)
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",CGTN Documentary (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",CGTN Documentary (1080p)
+#EXTGRP:Познавательные (Мир)
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 group-title="Познавательные",China Travel (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",China Travel (1080p)
+#EXTGRP:Познавательные (Мир)
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Discovery Channel (Italy) (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Discovery Channel (Italy) (1080p)
+#EXTGRP:Познавательные (Мир)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Discovery Channel Southeast Asia (720p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Discovery Channel Southeast Asia (720p)
+#EXTGRP:Познавательные (Мир)
 http://antm.dynu.net:14285/rtp/232.84.1.47:8262
-#EXTINF:-1 group-title="Познавательные",DocuBox
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",DocuBox
+#EXTGRP:Познавательные (Мир)
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",EPlanet TV
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",EPlanet TV
+#EXTGRP:Познавательные (Мир)
 https://eplhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Познавательные",History (Bulgaria)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",History (Bulgaria)
+#EXTGRP:Познавательные (Мир)
 http://213.91.179.28:8000/play/a0c1
-#EXTINF:-1 group-title="Познавательные",History Asia (720p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",History Asia (720p)
+#EXTGRP:Познавательные (Мир)
 https://freem3u.xyz/api/live/play.m3u8?vid=9856
-#EXTINF:-1 group-title="Познавательные",Investigation Discovery (Hungary)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Investigation Discovery (Hungary)
+#EXTGRP:Познавательные (Мир)
 http://88.212.7.14/live/id_hun/index.m3u8
-#EXTINF:-1 group-title="Познавательные",Karbala Documentary
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Karbala Documentary
+#EXTGRP:Познавательные (Мир)
 https://ktvlive.online/stream/hls/ch3.m3u8
-#EXTINF:-1 group-title="Познавательные",Love Nature 4K (2160p) [Geo-blocked]
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Love Nature 4K (2160p) [Geo-blocked]
+#EXTGRP:Познавательные (Мир)
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
-#EXTINF:-1 group-title="Познавательные",Love Nature 4K Czechia
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Love Nature 4K Czechia
+#EXTGRP:Познавательные (Мир)
 http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Love The Planet (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Love The Planet (1080p)
+#EXTGRP:Познавательные (Мир)
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",National Geographic (Bulgaria)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",National Geographic (Bulgaria)
+#EXTGRP:Познавательные (Мир)
 http://213.91.179.28:8000/play/a0ct
-#EXTINF:-1 group-title="Познавательные",National Geographic Wild (Romania) HD (1080i)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",National Geographic Wild (Romania) HD (1080i)
+#EXTGRP:Познавательные (Мир)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
-#EXTINF:-1 group-title="Познавательные",NatureTime AU (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",NatureTime AU (1080p)
+#EXTGRP:Познавательные (Мир)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",NatureTime France (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",NatureTime France (1080p)
+#EXTGRP:Познавательные (Мир)
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Persiana Docs
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Persiana Docs
+#EXTGRP:Познавательные (Мир)
 https://scihls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Познавательные",Persiana Travel
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Persiana Travel
+#EXTGRP:Познавательные (Мир)
 https://ptravelhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Познавательные",RTR-Planeta (720p) [Geo-blocked]
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",RT Documentary (1080p) [Geo-blocked]
+#EXTGRP:Познавательные (Мир)
+https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные (Мир)",RTR-Planeta (720p) [Geo-blocked]
+#EXTGRP:Познавательные (Мир)
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
-#EXTINF:-1 group-title="Познавательные",RTR-Planeta Asia (576p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",RTR-Planeta Asia (576p)
+#EXTGRP:Познавательные (Мир)
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
-#EXTINF:-1 group-title="Познавательные",RTR-Planeta Europe (720p) [Geo-blocked]
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",RTR-Planeta Europe (720p) [Geo-blocked]
+#EXTGRP:Познавательные (Мир)
 https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
-#EXTINF:-1 group-title="Познавательные",Stingray Naturescape (1080p)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Stingray Naturescape (1080p)
+#EXTGRP:Познавательные (Мир)
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="Познавательные",Viasat History (Czech Republic)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Viasat History (Czech Republic)
+#EXTGRP:Познавательные (Мир)
 http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="Познавательные",Viasat Nature (Czech Republic)
-#EXTGRP:Познавательные
+#EXTINF:-1 group-title="Познавательные (Мир)",Viasat Nature (Czech Republic)
+#EXTGRP:Познавательные (Мир)
 http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",CG Entertainment (720p)
-#EXTGRP:Развлекательные
-https://cgentertainment-cgtv-1-it.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",Entertainment Tonight (1080p)
-#EXTGRP:Развлекательные
-https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
-#EXTINF:-1 group-title="Развлекательные",Estrella Games (1080p)
-#EXTGRP:Развлекательные
-https://estrella-games-oando.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",Game Show Network (720p) [Not 24/7]
-#EXTGRP:Развлекательные
-https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",Great Entertainment Television (720p)
-#EXTGRP:Развлекательные
-https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",MRTV Entertainment
-#EXTGRP:Развлекательные
-https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
-#EXTINF:-1 group-title="Развлекательные",The Graham Norton Show (1080p)
-#EXTGRP:Развлекательные
-https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Развлекательные",World Entertainment TV 42
-#EXTGRP:Развлекательные
-http://3bb.engatetv.com:25461/hstn/line/147
-#EXTINF:-1 group-title="Спорт",5Sport 4K (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",5Sport 4K (1080p)
+#EXTGRP:Спорт (Мир)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",ACI Sport TV SD (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",ACI Sport TV SD (1080p)
+#EXTGRP:Спорт (Мир)
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 group-title="Спорт",Al Iraqia Sport (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Al Iraqia Sport (720p)
+#EXTGRP:Спорт (Мир)
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
-#EXTINF:-1 group-title="Спорт",AntenaSport
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",AntenaSport
+#EXTGRP:Спорт (Мир)
 https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
-#EXTINF:-1 group-title="Спорт",AS3 Sport TV (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",AS3 Sport TV (1080p)
+#EXTGRP:Спорт (Мир)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
-#EXTINF:-1 group-title="Спорт",beIN Sports 2 France
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",beIN Sports 2 France
+#EXTGRP:Спорт (Мир)
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
-#EXTINF:-1 group-title="Спорт",beIN Sports English 2
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",beIN Sports English 2
+#EXTGRP:Спорт (Мир)
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
-#EXTINF:-1 group-title="Спорт",beIN SPORTS XTRA (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",beIN SPORTS XTRA (1080p)
+#EXTGRP:Спорт (Мир)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",beIN SPORTS XTRA en Espanol (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",beIN SPORTS XTRA en Espanol (1080p)
+#EXTGRP:Спорт (Мир)
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
-#EXTINF:-1 group-title="Спорт",Canal Showsport (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Canal Showsport (720p)
+#EXTGRP:Спорт (Мир)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-#EXTINF:-1 group-title="Спорт",CBS Sports Golazo Network (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",CBS Sports Golazo Network (720p)
+#EXTGRP:Спорт (Мир)
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 group-title="Спорт",CT Sport (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",CT Sport (720p)
+#EXTGRP:Спорт (Мир)
 http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",DD Sports (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",DD Sports (1080p)
+#EXTGRP:Спорт (Мир)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
-#EXTINF:-1 group-title="Спорт",ESPN8: The Ocho (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",ESPN8: The Ocho (1080p)
+#EXTGRP:Спорт (Мир)
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-#EXTINF:-1 group-title="Спорт",Esport3 Originals (1080p) [Not 24/7]
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Esport3 Originals (1080p) [Not 24/7]
+#EXTGRP:Спорт (Мир)
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 1 (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 (1080p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 1 Bulgaria
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 Bulgaria
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a05y
-#EXTINF:-1 group-title="Спорт",Eurosport 1 Czechia
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 Czechia
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 1 Hungary
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 Hungary
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/esp1_hun/index.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 1 Italy (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 Italy (720p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_it/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 1 UK (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 1 UK (720p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 (1080p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 Bulgaria
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 Bulgaria
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a04b
-#EXTINF:-1 group-title="Спорт",Eurosport 2 Czechia
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 Czechia
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 Germany
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 Germany
+#EXTGRP:Спорт (Мир)
 http://46.244.99.71:8181/stream/74/index.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 Hungary
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 Hungary
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/esp2_hun/index.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 Italy (540p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 Italy (540p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 2 UK (540p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 2 UK (540p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurosport 4K Czechia
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurosport 4K Czechia
+#EXTGRP:Спорт (Мир)
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Eurovision Sport (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Eurovision Sport (1080p)
+#EXTGRP:Спорт (Мир)
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Fox Sports News (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Fox Sports News (1080p)
+#EXTGRP:Спорт (Мир)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1 group-title="Спорт",FTF Sports (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",FTF Sports (720p)
+#EXTGRP:Спорт (Мир)
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
-#EXTINF:-1 group-title="Спорт",Fubo Sports Network (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Fubo Sports Network (1080p)
+#EXTGRP:Спорт (Мир)
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="Спорт",HBCU-GO Sports (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",HBCU-GO Sports (720p)
+#EXTGRP:Спорт (Мир)
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Jordan Sport (1080p) [Geo-blocked]
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Jordan Sport (1080p) [Geo-blocked]
+#EXTGRP:Спорт (Мир)
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
-#EXTINF:-1 group-title="Спорт",KTV Sport (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",KTV Sport (1080p)
+#EXTGRP:Спорт (Мир)
 https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="Спорт",KTV Sport Plus (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",KTV Sport Plus (1080p)
+#EXTGRP:Спорт (Мир)
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-#EXTINF:-1 group-title="Спорт",M4 Sport (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",M4 Sport (1080p)
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 group-title="Спорт",Max Sport 1 (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Max Sport 1 (720p)
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a0as
-#EXTINF:-1 group-title="Спорт",Max Sport 2 (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Max Sport 2 (720p)
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a0at
-#EXTINF:-1 group-title="Спорт",Max Sport 3 (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Max Sport 3 (720p)
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a0ar
-#EXTINF:-1 group-title="Спорт",Max Sport 4
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Max Sport 4
+#EXTGRP:Спорт (Мир)
 http://213.91.179.28:8000/play/a05n
-#EXTINF:-1 group-title="Спорт",MEGOGO Sport
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",MEGOGO Sport
+#EXTGRP:Спорт (Мир)
 http://194.213.121.1:4321/udp/228.0.0.19:1234
-#EXTINF:-1 group-title="Спорт",MNB Sport (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",MNB Sport (1080p)
+#EXTGRP:Спорт (Мир)
 https://live.mnb.mn/hls/mnb_sport.stream.m3u8
-#EXTINF:-1 group-title="Спорт",More Than Sports TV (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",More Than Sports TV (1080p)
+#EXTGRP:Спорт (Мир)
 https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",MRTV Sports [Not 24/7]
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",MRTV Sports [Not 24/7]
+#EXTGRP:Спорт (Мир)
 https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
-#EXTINF:-1 group-title="Спорт",ON Sports HD (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",ON Sports HD (720p)
+#EXTGRP:Спорт (Мир)
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
-#EXTINF:-1 group-title="Спорт",ON Sports+ (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",ON Sports+ (720p)
+#EXTGRP:Спорт (Мир)
 http://antm.dynu.net:14285/rtp/232.84.1.220:9294
-#EXTINF:-1 group-title="Спорт",ORF Sport+
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",ORF Sport+
+#EXTGRP:Спорт (Мир)
 https://test02.mdn.ors.at/orf/orfs/qxa/manifest.m3u8
-#EXTINF:-1 group-title="Спорт",Prima Sport Czechia
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Prima Sport Czechia
+#EXTGRP:Спорт (Мир)
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
-#EXTINF:-1 group-title="Спорт",QazSport (480p) [Geo-blocked]
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",QazSport (480p) [Geo-blocked]
+#EXTGRP:Спорт (Мир)
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Sport (Slovakia) (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Sport (Slovakia) (1080p)
+#EXTGRP:Спорт (Мир)
 http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Sport1 (Czech Republic) HD
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Sport1 (Czech Republic) HD
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Sport2 HD
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Sport2 HD
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Sports First TV (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Sports First TV (1080p)
+#EXTGRP:Спорт (Мир)
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
-#EXTINF:-1 group-title="Спорт",Sports Television (1080p) [Not 24/7]
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Sports Television (1080p) [Not 24/7]
+#EXTGRP:Спорт (Мир)
 https://live.koryocdn.org/sports/index.m3u8
-#EXTINF:-1 group-title="Спорт",SportsGrid (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",SportsGrid (1080p)
+#EXTGRP:Спорт (Мир)
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Star Sports Khel (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Star Sports Khel (1080p)
+#EXTGRP:Спорт (Мир)
 http://103.175.73.12:8080/live/151/151_0.m3u8
-#EXTINF:-1 group-title="Спорт",Swerve Sports (720p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Swerve Sports (720p)
+#EXTGRP:Спорт (Мир)
 https://a-cdn.klowdtv.com/live3/swervewomenssports_720p/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",Tennis Channel (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Tennis Channel (1080p)
+#EXTGRP:Спорт (Мир)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",TF1 (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",TF1 (1080p)
+#EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",TNT Sports Premium ArgentinaHD (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",TNT Sports Premium ArgentinaHD (1080p)
+#EXTGRP:Спорт (Мир)
 http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1 group-title="Спорт",Trace Sport Stars (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Trace Sport Stars (1080p)
+#EXTGRP:Спорт (Мир)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",TyC Sports (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",TyC Sports (1080p)
+#EXTGRP:Спорт (Мир)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1 group-title="Спорт",W-Sport
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",W-Sport
+#EXTGRP:Спорт (Мир)
 http://88.212.7.14/live/wsport_atk/index.m3u8
-#EXTINF:-1 group-title="Спорт",Willow Sports (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",Willow Sports (1080p)
+#EXTGRP:Спорт (Мир)
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
-#EXTINF:-1 group-title="Спорт",World of Freesports (1080p)
-#EXTGRP:Спорт
+#EXTINF:-1 group-title="Спорт (Мир)",World of Freesports (1080p)
+#EXTGRP:Спорт (Мир)
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
