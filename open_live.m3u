@@ -1,850 +1,37 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 group-title="РФ / Общие",1 КБР | Нальчик
-#EXTGRP:РФ / Общие
-https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R01_KBR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",10 (Петрозаводск)
-#EXTGRP:РФ / Общие
-http://ic.radio10.live/stream.mp3
-#EXTINF:-1 group-title="РФ / Общие",10 Новокузнецк
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
-#EXTINF:-1 group-title="РФ / Общие",107 (Краснодар)
-#EXTGRP:РФ / Общие
-http://62.183.34.109:8000/radio107_320.mp3
-#EXTINF:-1 group-title="РФ / Общие",11 канал | Пенза
-#EXTGRP:РФ / Общие
-https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R03_NASHDOM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",12 канал | Вологодская область
-#EXTGRP:РФ / Общие
-https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",12 канал | Омск
-#EXTGRP:РФ / Общие
-https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",12 Череповец
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
-#EXTINF:-1 group-title="РФ / Общие",2 (Хабаровск)
-#EXTGRP:РФ / Общие
-http://212.19.18.133:8000/stream
-#EXTINF:-1 group-title="РФ / Общие",3 (Омск)
-#EXTGRP:РФ / Общие
-http://81.23.194.18:8010/radio3.mp3
-#EXTINF:-1 group-title="РФ / Общие",31 канал | Челябинск
-#EXTGRP:РФ / Общие
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",4 Екатеринбург
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
-#EXTINF:-1 group-title="РФ / Общие",4 канал | Свердловская область
-#EXTGRP:РФ / Общие
-https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",41 Регион
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=c2yyGKxGXD8F4Aak8ZFqag&e=2097192850
-#EXTINF:-1 group-title="РФ / Общие",41 Регион | Камчатский край
-#EXTGRP:РФ / Общие
-https://s14131.cdn.ngenix.net/hls/CH_R02_41REG_OTT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",450 Губерния | Самарская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",54 (Новосибирск)
-#EXTGRP:РФ / Общие
-http://91.202.68.50:8000/;stream.mp3
-#EXTINF:-1 group-title="РФ / Общие",6 ТВ | Хабаровский край
-#EXTGRP:РФ / Общие
-https://s97982.cdn.ngenix.net/hls/CH_R27_6TV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",7 канал | Красноярск
-#EXTGRP:РФ / Общие
-https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",78 Санкт-Петербург
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853
-#EXTINF:-1 group-title="РФ / Общие",8 канал | Владивосток
-#EXTGRP:РФ / Общие
-https://s91030.cdn.ngenix.net/hls/CH_R01_OTT8KANAL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",8 канал | Красноярск
-#EXTGRP:РФ / Общие
-http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",8 канал | Новосибирск
-#EXTGRP:РФ / Общие
-http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Cartoon Classics (Russia)
-#EXTGRP:РФ / Общие
-http://88.218.242.237:8001/Cartoon_Classics
-#EXTINF:-1 group-title="РФ / Общие",CGTN Russian (1080p)
-#EXTGRP:РФ / Общие
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",CGTN Русский
-#EXTGRP:РФ / Общие
-https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Channel 10 (Russia) (576i)
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:-1 group-title="РФ / Общие",Channel One (Russia) Europa (1080p)
-#EXTGRP:РФ / Общие
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",DW Russian (1080p)
-#EXTGRP:РФ / Общие
-https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 group-title="РФ / Общие",GLN 24 (Геленджик)
-#EXTGRP:РФ / Общие
-http://serv25.vintera.tv:8081/gelendzhik/stream_1/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",GLN 24 | Краснодарский край
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Kino 1 [Not 24/7]
-#EXTGRP:РФ / Общие
-http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Kino Jam
-#EXTGRP:РФ / Общие
-https://kinowalk.hopto.org/kinojam_live
-#EXTINF:-1 group-title="РФ / Общие",Kinoseriya (576p)
-#EXTGRP:РФ / Общие
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
-#EXTINF:-1 group-title="РФ / Общие",Mix (Хабаровск)
-#EXTGRP:РФ / Общие
-http://radio.gubernia.com:8000/radio4
-#EXTINF:-1 group-title="РФ / Общие",Muzyka Kino [Not 24/7]
-#EXTGRP:РФ / Общие
-https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Nano Нано
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
-#EXTINF:-1 group-title="РФ / Общие",Next | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Radio 1 (Russia) (720p) [Geo-blocked]
-#EXTGRP:РФ / Общие
-https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Record Russian Hits
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=2N-GVQLxrgun3Tq-9KpW7Q&e=2097192880
-#EXTINF:-1 group-title="РФ / Общие",Record Russian Mix
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=UeclMkCt9HOa_cbwAbgWew&e=2097192882
-#EXTINF:-1 group-title="РФ / Общие",Record Гоп
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=liMqFY6CjJpx1A66pqfLNw&e=2097192881
-#EXTINF:-1 group-title="РФ / Общие",Record Супердискотека 90х
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=ZRNZwWe2g3iBYIhmwRB4Ew&e=2097192879
-#EXTINF:-1 group-title="РФ / Общие",Revolution (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://revolutionradio.ru:8000/live.mp3
-#EXTINF:-1 group-title="РФ / Общие",RTД (3)
-#EXTGRP:РФ / Общие
-https://streaming.thestream.cyou/live/554.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +1 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +2 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +3 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +4 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +5 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +6 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +7 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +8 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-1 +9 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-24 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-K +2 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-K +4 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-K +7 (1080p)
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Russia-K HD (1080p)
-#EXTGRP:РФ / Общие
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Telecafe (Russia) (720p)
-#EXTGRP:РФ / Общие
-https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-#EXTINF:-1 group-title="РФ / Общие",TV Губерния | Воронеж
-#EXTGRP:РФ / Общие
-https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_TVGUBERNIYA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",TVоя | Тюмень
-#EXTGRP:РФ / Общие
-http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Viasat Kino Comedy HD
-#EXTGRP:РФ / Общие
-http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==
-#EXTINF:-1 group-title="РФ / Общие",Viasat Kino World
-#EXTGRP:РФ / Общие
-http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
-#EXTINF:-1 group-title="РФ / Общие",Абакан 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508
-#EXTINF:-1 group-title="РФ / Общие",Авторадио
-#EXTGRP:РФ / Общие
-http://23.105.238.4/gpm-avtoradio495.aacp
-#EXTINF:-1 group-title="РФ / Общие",Аист | Иркутская область
-#EXTGRP:РФ / Общие
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AIST/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Аист | Орехово-Зуево
-#EXTGRP:РФ / Общие
-http://141.101.205.134:8080/hls/tvaist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Актис | Иркутская область
-#EXTGRP:РФ / Общие
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AKTIS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Алмазный край
-#EXTGRP:РФ / Общие
-http://stream.almaz-media.tv:8081/hls/720.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Алмазный край | Якутия
-#EXTGRP:РФ / Общие
-https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Андийцы
-#EXTGRP:РФ / Общие
-https://v2.catcast.tv/content/34114/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Анимач
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
-#EXTINF:-1 group-title="РФ / Общие",АОТВ | Амурская область
-#EXTGRP:РФ / Общие
-https://s84942.cdn.ngenix.net/hls/CH_R28_AOT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Аригус
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=tc9B8686xgu6OBxoctdxNQ&e=2097192855
-#EXTINF:-1 group-title="РФ / Общие",Аригус | Бурятия
-#EXTGRP:РФ / Общие
-https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Арис 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
-#EXTINF:-1 group-title="РФ / Общие",Арис 24 | Башкортостан
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/test/aris/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Арктик | Мурманск
-#EXTGRP:РФ / Общие
-https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Армия (Украина)
-#EXTGRP:РФ / Общие
-http://212.26.132.129:8000/ArmyFM
-#EXTINF:-1 group-title="РФ / Общие",Архыз 24 Light | Карачаево-Черкесия
-#EXTGRP:РФ / Общие
-http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Архыз 24 | Карачаево-Черкесия
-#EXTGRP:РФ / Общие
-https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Астрахань 24 | Астрахань
-#EXTGRP:РФ / Общие
-https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",АТВ | Бурятия
-#EXTGRP:РФ / Общие
-https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",АТВ | Ставрополь
-#EXTGRP:РФ / Общие
-http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_ATV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ашкадар (Уфа)
-#EXTGRP:РФ / Общие
-http://radio.mediacdn.ru/ashkadar.mp3
-#EXTINF:-1 group-title="РФ / Общие",Балтик Плюс (Калининград)
-#EXTGRP:РФ / Общие
-http://bp.koenig.ru:8000/Baltic_Plus_mp3_128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Барс
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501
-#EXTINF:-1 group-title="РФ / Общие",Барс | Иваново
-#EXTGRP:РФ / Общие
-https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Башкортостан 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=9D7BtOowIS8D4fXWSLfI4w&e=2097192854
-#EXTINF:-1 group-title="РФ / Общие",Башкортостан 24 | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Белгород 24 | Белгородская область
-#EXTGRP:РФ / Общие
-https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Бизнес
-#EXTGRP:РФ / Общие
-http://bfm.hostingradio.ru:8004/fm
-#EXTINF:-1 group-title="РФ / Общие",Благовестие (Воронеж)
-#EXTGRP:РФ / Общие
-http://live.borneo.ru:8888/bv128
-#EXTINF:-1 group-title="РФ / Общие",Большая Азия
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=RmI8oVByTTxcF8I6RpTmbg&e=2097153913
-#EXTINF:-1 group-title="РФ / Общие",Борнео (Воронеж)
-#EXTGRP:РФ / Общие
-http://live.borneo.ru:8888/128
-#EXTINF:-1 group-title="РФ / Общие",Бруклин
-#EXTGRP:РФ / Общие
-http://stream.bfmradio.us:8070/radio
-#EXTINF:-1 group-title="РФ / Общие",Брянская губерния HD
-#EXTGRP:РФ / Общие
-https://online.guberniya.tv/hls/gub_3500K/Guberniya_HD_3500K.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Брянская Губерния | Брянск
-#EXTGRP:РФ / Общие
-https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",БСТ 24 | Братск
-#EXTGRP:РФ / Общие
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",БСТ Башкортостан
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=gvH6XW_dW7Ux49dFXgZiKQ&e=2097192863
-#EXTINF:-1 group-title="РФ / Общие",БТВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866
-#EXTINF:-1 group-title="РФ / Общие",Буряад
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=JZHjLQHO5XUyMEbTo9eMqg&e=2097192844
-#EXTINF:-1 group-title="РФ / Общие",Буряад | Бурятия
-#EXTGRP:РФ / Общие
-http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_BURYAAD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Буу!
-#EXTGRP:РФ / Общие
-http://buu.hostingradio.ru:8005/radio
-#EXTINF:-1 group-title="РФ / Общие",Ваня
-#EXTGRP:РФ / Общие
-https://stream-msk-17.ott.tricolor.tv/dtv/id954_MSKSG-PVR-1--radio_vanya/01/plst.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Вариант | Владимирская область
 #EXTGRP:РФ / Общие
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Вектор | Свердловская область
-#EXTGRP:РФ / Общие
-http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Вера
-#EXTGRP:РФ / Общие
-http://radiovera.hostingradio.ru:8007/radiovera_128
-#EXTINF:-1 group-title="РФ / Общие",Ветта 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=5FidVo1wgPquAvP-zAbwug&e=2097192856
-#EXTINF:-1 group-title="РФ / Общие",Ветта 24 | Пермь
-#EXTGRP:РФ / Общие
-https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Визави (Невинномысск)
-#EXTGRP:РФ / Общие
-http://94.250.249.126:8000/radio
-#EXTINF:-1 group-title="РФ / Общие",Властелин колец
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=_wi82-7sVmkPdTgg1dTPfw&e=2097192842
-#EXTINF:-1 group-title="РФ / Общие",Вместе РФ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118
-#EXTINF:-1 group-title="РФ / Общие",Волга 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=zSmxr8hSl7PcCBVTba7Y5w&e=2097192853
-#EXTINF:-1 group-title="РФ / Общие",Волга 24 | Нижний Новгород
-#EXTGRP:РФ / Общие
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R04_VREMYAN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Волга | Нижний Новгород
-#EXTGRP:РФ / Общие
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Волгоград 1 | Волгоградская область
-#EXTGRP:РФ / Общие
-https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Волгоград 24
-#EXTGRP:РФ / Общие
-http://88.87.79.40:8888/Volgograd24
-#EXTINF:-1 group-title="РФ / Общие",Волгоград 24 | Волгоградская область
-#EXTGRP:РФ / Общие
-https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Волейбол
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462
-#EXTINF:-1 group-title="РФ / Общие",Воскресение
-#EXTGRP:РФ / Общие
-https://stream-msk-06.ott.tricolor.tv/dtv/id780_MSKSG-PVR-1--Voskreseniye/01/plst.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Восток 24
-#EXTGRP:РФ / Общие
-http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Восток 24 | Владивосток
-#EXTGRP:РФ / Общие
-https://s91030.cdn.ngenix.net/hls/CH_R01_VOSTOK24_OTT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Восточная Европа
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ВОТ | Липецкая область
-#EXTGRP:РФ / Общие
-https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Все ТВ
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ВсеТВ
-#EXTGRP:РФ / Общие
-https://kinowalk.hopto.org/maldrvsetv_live
-#EXTINF:-1 group-title="РФ / Общие",Вся Уфа
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504
-#EXTINF:-1 group-title="РФ / Общие",ВТК 41 Аргуст | Воронеж
-#EXTGRP:РФ / Общие
-https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Высокий рейтинг
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/top-rating/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Вышка (Екатеринбург)
-#EXTGRP:РФ / Общие
-http://stream.vyshka24.ru/256
-#EXTINF:-1 group-title="РФ / Общие",Гамаюн
-#EXTGRP:РФ / Общие
-http://gamaun.online:8020/radio
-#EXTINF:-1 group-title="РФ / Общие",Гараж
-#EXTGRP:РФ / Общие
-http://213.189.208.146:8005/Garagefm192
-#EXTINF:-1 group-title="РФ / Общие",Гарри Поттер
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=_752QMKXNSGAzqTdbrg8cA&e=2097192842
-#EXTINF:-1 group-title="РФ / Общие",Гоп
-#EXTGRP:РФ / Общие
-https://hls-01-radiorecord.hostingradio.ru/record-gop/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Гордость
-#EXTGRP:РФ / Общие
-http://134.0.119.161:9090/ostankino
-#EXTINF:-1 group-title="РФ / Общие",Город (Екатеринбург)
-#EXTGRP:РФ / Общие
-http://radio.gorodfm.ru:8000/gorodfm
-#EXTINF:-1 group-title="РФ / Общие",Город 24 | Амурская область
-#EXTGRP:РФ / Общие
-https://s84942.cdn.ngenix.net/hls/CH_R28_GOROD24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Город | Рязань
-#EXTGRP:РФ / Общие
-https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Городской телеканал | Ярославская область
-#EXTGRP:РФ / Общие
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Град Петров
-#EXTGRP:РФ / Общие
-https://stream-msk-17.ott.tricolor.tv/dtv/id963_MSKSG-PVR-1--Grad_Petrov/01/plst.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Губерния 33
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=ASiS67uH5J5_TC5QiTGufQ&e=2097192858
 #EXTINF:-1 group-title="РФ / Общие",Губерния 33 | Владимирская область
 #EXTGRP:РФ / Общие
 https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Губерния | Хабаровский край
-#EXTGRP:РФ / Общие
-https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Дагестан (Махачкала)
-#EXTGRP:РФ / Общие
-http://radio05.ru:8000/radio_dagestan_128
-#EXTINF:-1 group-title="РФ / Общие",Движения Первых
-#EXTGRP:РФ / Общие
-https://schoolradio.hostingradio.ru:18026/schoolradio128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Девятка
-#EXTGRP:РФ / Общие
-http://devyatka.iptv2022.com/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Девятка | Киров
-#EXTGRP:РФ / Общие
-https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_9TV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Джем
-#EXTGRP:РФ / Общие
-https://online.jamfm.ru/jam_aacplus?v=1743007755223
-#EXTINF:-1 group-title="РФ / Общие",Дзержинск | Нижегородская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Диполь (Тюмень)
-#EXTGRP:РФ / Общие
-http://icecast.sibinformburo.cdnvideo.ru:8000/dipolfm
-#EXTINF:-1 group-title="РФ / Общие",Документалки и шоу
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=T_xuMk4YpDrxe5e-S4ycnw&e=2097192829
 #EXTINF:-1 group-title="РФ / Общие",Домашний
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Домашний +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Домашний +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Домашний +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ДОН 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=ft5-zW7e925PSQeEoBJuTw&e=2097192856
-#EXTINF:-1 group-title="РФ / Общие",Дон 24 | Ростов-на-Дону
-#EXTGRP:РФ / Общие
-https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_DON24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Дорамы
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209
-#EXTINF:-1 group-title="РФ / Общие",Дорожное
-#EXTGRP:РФ / Общие
-http://emgregion.hostingradio.ru:8064/moscow.dorognoe.mp3
-#EXTINF:-1 group-title="РФ / Общие",Драматические
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Tvvz87JNiWE2MowBQLIf3g&e=2097192840
-#EXTINF:-1 group-title="РФ / Общие",Евразия
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=0ELgFLJCzU3s7uPdSW2DDQ&e=2097192861
-#EXTINF:-1 group-title="РФ / Общие",Евразия | Орск
-#EXTGRP:РФ / Общие
-https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_EVRAZIY/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Европа Плюс
-#EXTGRP:РФ / Общие
-http://europaplus.hostingradio.ru:8014/europaplus320.mp3
-#EXTINF:-1 group-title="РФ / Общие",Енисей Красноярск
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=h0GtfdabbRVz8jPAMpQOBw&e=2097192863
-#EXTINF:-1 group-title="РФ / Общие",Жизнь Глазова | Удмуртская Республика
-#EXTGRP:РФ / Общие
-https://yellow.garant.tv/glazov24/stream.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Загородная Жизнь
-#EXTGRP:РФ / Общие
-http://185.57.68.33/40/mpegts
-#EXTINF:-1 group-title="РФ / Общие",Загородный
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=nNi6Vi3LAzZ-WDqSK3z29g&e=2096890201
 #EXTINF:-1 group-title="РФ / Общие",Звезда
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Звезда +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Звезда +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Звезда +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Звездные войны
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=_pBkFIndChRbc6UFZDHSPQ&e=2097192841
-#EXTINF:-1 group-title="РФ / Общие",ЗРТК | Забайкальский край
-#EXTGRP:РФ / Общие
-https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_RTKZAB/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Индийские
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977
-#EXTINF:-1 group-title="РФ / Общие",Индийское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/indiyskoe/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Интерволна (Челябинск)
-#EXTGRP:РФ / Общие
-http://online.intervolna.ru:8001/radio192
-#EXTINF:-1 group-title="РФ / Общие",Инфо 24 | Курганcкая областьы
-#EXTGRP:РФ / Общие
-https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Искатель
-#EXTGRP:РФ / Общие
-http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Истоки
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=UFcObdXgmj-_Y1_UEbQXUg&e=2097192868
-#EXTINF:-1 group-title="РФ / Общие",Истоки | Орловская область
-#EXTGRP:РФ / Общие
-https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ISTOKI/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",К16 Саров | Нижегородская область
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/test/k16/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Кавказ 24 | Ставрополь
-#EXTGRP:РФ / Общие
-https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_KAVKAZ24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Артхаус
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-arthaus/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Болливуд
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-bollivud/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Док
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-dok/index.m3u8
 #EXTINF:-1 group-title="РФ / Общие",КАДР Мир
 #EXTGRP:РФ / Общие
 https://live.antenna-tv.com/kadr-mir/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Новинки
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-novinki/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Приключения
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Природа
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-priroda/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Семья
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-semya/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Советское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Триллер
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-triller/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КАДР Турция
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kadr-turciya/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Калейдоскоп ТВ
-#EXTGRP:РФ / Общие
-http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Калина Красная
-#EXTGRP:РФ / Общие
-http://icecast-studio21.cdnvideo.ru/KalynaK_1a
-#EXTINF:-1 group-title="РФ / Общие",Камчатка 1 | Камчатский край
-#EXTGRP:РФ / Общие
-https://s14131.cdn.ngenix.net/hls/CH_R41_KAMCHATKA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Камчатка HD
-#EXTGRP:РФ / Общие
-https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Канада и Австралия
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Каскад | Калининград
-#EXTGRP:РФ / Общие
-https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Катунь 24 | Алтайский край
-#EXTGRP:РФ / Общие
-https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_KATUN24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Квант (Кемерово)
-#EXTGRP:РФ / Общие
-http://radio.rikt.ru:8000/trk-kvant
-#EXTINF:-1 group-title="РФ / Общие",Кекс
-#EXTGRP:РФ / Общие
-http://listen6.myradio24.com:9000/5390
-#EXTINF:-1 group-title="РФ / Общие",Книга
-#EXTGRP:РФ / Общие
-http://bookradio.hostingradio.ru:8069/fm
-#EXTINF:-1 group-title="РФ / Общие",Колыма Плюс | Магаданская область
-#EXTGRP:РФ / Общие
-https://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_KOLYMA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Колыма-Плюс
-#EXTGRP:РФ / Общие
-https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Комедийные
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=CBh-ML6jsnnUAjTS-UCP7w&e=2097192837
-#EXTINF:-1 group-title="РФ / Общие",Коммерсант
-#EXTGRP:РФ / Общие
-http://kommersant77.hostingradio.ru:8016/kommersant128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Компот
-#EXTGRP:РФ / Общие
-http://s4.radioheart.ru:8023/nonstop
-#EXTINF:-1 group-title="РФ / Общие",Комсомольская Правда
-#EXTGRP:РФ / Общие
-http://kpradio.hostingradio.ru:8000/128
-#EXTINF:-1 group-title="РФ / Общие",Конгресс ТВ
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Космос и будущее
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/kosmos/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Красная линия
-#EXTGRP:РФ / Общие
-https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Краснодар (2) | Краснодарский край
-#EXTGRP:РФ / Общие
-https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_KRDAR_KRASNODAR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Криминальные
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=ZViWslqB8ymu600ccOT-wQ&e=2097192836
-#EXTINF:-1 group-title="РФ / Общие",Крым
-#EXTGRP:РФ / Общие
-https://cdn.1tvcrimea.ru/radio.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Крым 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=2xwALHvZxapXXO_J_be2_g&e=2097192847
-#EXTINF:-1 group-title="РФ / Общие",Крым 24 | Крым
-#EXTGRP:РФ / Общие
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:-1 group-title="РФ / Общие",КТВ Луч | Самарская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_KTVLUCH/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Кубань 24 (2) | Краснодарский край
-#EXTGRP:РФ / Общие
-https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_OTT_STH_KRDAR_KUBAN24-T/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Кузбасс (Кемерово)
-#EXTGRP:РФ / Общие
-http://212.75.194.94:8000/KuzbassFM
 #EXTINF:-1 group-title="РФ / Общие",Кузбасс Первый | Кемеровская область
 #EXTGRP:РФ / Общие
 https://rt-sib-kem-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KEM_GTRK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Кунел (Татарстан)
-#EXTGRP:РФ / Общие
-http://live.kunelradio.ru:8000/128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Курай (Татарстан)
-#EXTGRP:РФ / Общие
-http://av.bimradio.ru:8066/kurai_mp3
-#EXTINF:-1 group-title="РФ / Общие",Латиноамериканские
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=quf7T2bOZz0kIetkcigrsg&e=2097192839
-#EXTINF:-1 group-title="РФ / Общие",Лен ТВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=bL4OcyTEGgK0_T40AdfBrg&e=2097192848
-#EXTINF:-1 group-title="РФ / Общие",Лен ТВ 24 | Ленинградская область
-#EXTGRP:РФ / Общие
-https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Леопард
-#EXTGRP:РФ / Общие
-http://radio-server.imfurry.ru:8000/iceleo192
-#EXTINF:-1 group-title="РФ / Общие",Липецк 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508
-#EXTINF:-1 group-title="РФ / Общие",Липецкое время
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
-#EXTINF:-1 group-title="РФ / Общие",Липецкое время 24 | Липецкая область
-#EXTGRP:РФ / Общие
-https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_LVREM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ЛТВ Люберцы
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=cY-CjwEVHcIm6bU38AMKPw&e=2097192852
-#EXTINF:-1 group-title="РФ / Общие",Луганск 24
-#EXTGRP:РФ / Общие
-https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Лянтор (Ханты-Мансийск)
-#EXTGRP:РФ / Общие
-http://a2.radioheart.ru:8015/admin
-#EXTINF:-1 group-title="РФ / Общие",М24 Москва
-#EXTGRP:РФ / Общие
-https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Магас
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=4Ut8AGEdk6Ply73MW9EIew&e=2097192866
-#EXTINF:-1 group-title="РФ / Общие",Майдан (Казань)
-#EXTGRP:РФ / Общие
-https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_MAIDAN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Максимум
-#EXTGRP:РФ / Общие
-http://maximum.hostingradio.ru/maximum128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Матур (Татарстан/Башкортостан)
-#EXTGRP:РФ / Общие
-https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Мелодия (Воронеж)
-#EXTGRP:РФ / Общие
-http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
-#EXTINF:-1 group-title="РФ / Общие",Мелодрамы
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/melodramy/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Милицейская Волна
-#EXTGRP:РФ / Общие
-http://radiomv.hostingradio.ru/radiomv256.mp3
 #EXTINF:-1 group-title="РФ / Общие",Мир
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Мир +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Мир +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Мир +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Мир Белогорья
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=H494GXQmCaD3ZxDYc0sBMA&e=2097192865
 #EXTINF:-1 group-title="РФ / Общие",Мир Белогорья | Белгородская область
 #EXTGRP:РФ / Общие
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_MIR_BLG/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ММТВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=y__ahKC35tDVe8gYuKdScw&e=2097192877
-#EXTINF:-1 group-title="РФ / Общие",Модель для сборки
-#EXTGRP:РФ / Общие
-http://mds-station.com:8000/mds
-#EXTINF:-1 group-title="РФ / Общие",Москва FM
-#EXTGRP:РФ / Общие
-http://icecast.vgtrk.cdnvideo.ru/moscowfm128
-#EXTINF:-1 group-title="РФ / Общие",Москва Доверие
-#EXTGRP:РФ / Общие
-https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Моя Удмуртия (Ижевск)
-#EXTGRP:РФ / Общие
-http://radio.myudm.ru:10010/efir
-#EXTINF:-1 group-title="РФ / Общие",Моя Удмуртия | Удмуртская Республика
-#EXTGRP:РФ / Общие
-http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",МТВ Волгоград
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=Ml1AD5-MJGpZ3WdjTuRUfQ&e=2097192863
-#EXTINF:-1 group-title="РФ / Общие",Мы
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=1P_F5KP90EdJW9Og8IEdgw&e=2097192850
-#EXTINF:-1 group-title="РФ / Общие",Мы и город | Свердловская область
-#EXTGRP:РФ / Общие
-http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",МЭТР | Марий Эл
-#EXTGRP:РФ / Общие
-http://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_METR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",На семи холмах
-#EXTGRP:РФ / Общие
-http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
-#EXTINF:-1 group-title="РФ / Общие",Наш дом | Пенза
-#EXTGRP:РФ / Общие
-http://85.234.33.63/stream/c11.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Наши города | ХМАО-Югра
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NGOR_URAL_SUR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НВ (Украина)
-#EXTGRP:РФ / Общие
-http://91.218.212.84:8000/radionv.mp3
-#EXTINF:-1 group-title="РФ / Общие",НВК Саха (2) | Якутия
-#EXTGRP:РФ / Общие
-https://s34351.cdn.ngenix.net/hls/CH_R03_NVC_OTT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Неизвестная Россия
-#EXTGRP:РФ / Общие
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Нестандарт
-#EXTGRP:РФ / Общие
-http://listen.radionestandart.ru:8200/128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Ника
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=nk4RJbzpd-WY_iOpffMSXw&e=2097192851
-#EXTINF:-1 group-title="РФ / Общие",Ника | Калужская область
-#EXTGRP:РФ / Общие
-https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ННТВ
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146
 #EXTINF:-1 group-title="РФ / Общие",ННТВ | Нижегородская область
 #EXTGRP:РФ / Общие
 https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новгородское областное телевидение | Новгородская область
-#EXTGRP:РФ / Общие
-http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новогоднее
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/novogodnee/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новое
-#EXTGRP:РФ / Общие
-http://icecast-newradio.cdnvideo.ru/newradio3
-#EXTINF:-1 group-title="РФ / Общие",Новое | Казахстан
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новое время | ХМАО-Югра
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новый Век HD
-#EXTGRP:РФ / Общие
-https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_TAMB_NOVIY_VEK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Новый век | Тамбов
-#EXTGRP:РФ / Общие
-https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НСК 49 | Новосибирск
-#EXTGRP:РФ / Общие
-https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТВ +1
-#EXTGRP:РФ / Общие
-https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТВ +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТВ +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТВ +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",НТВ HD
 #EXTGRP:РФ / Общие
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
@@ -857,108 +44,12 @@ http://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="РФ / Общие",НТВ Стиль
 #EXTGRP:РФ / Общие
 http://cdn2.ntv.ru/th_style/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТК | Калмыкия
-#EXTGRP:РФ / Общие
-https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТМ | Мордовия
-#EXTGRP:РФ / Общие
-https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТС | Иркутская область
-#EXTGRP:РФ / Общие
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RENTVIRK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТС Ирбит | Свердловская область
-#EXTGRP:РФ / Общие
-https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",НТС Иркутск
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=QgC-Vsl2hUUUzDshxopJaA&e=2097192861
-#EXTINF:-1 group-title="РФ / Общие",НТС Севастополь
-#EXTGRP:РФ / Общие
-https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Обком | Омск
-#EXTGRP:РФ / Общие
-https://www.omsk-kprf.ru/hls/stream.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Область 45 | Курганcкая область
-#EXTGRP:РФ / Общие
-https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Образ (Нижний Новгород)
-#EXTGRP:РФ / Общие
-http://213.177.106.78:8000/;
-#EXTINF:-1 group-title="РФ / Общие",Омск ТВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518
-#EXTINF:-1 group-title="РФ / Общие",Омск ТВ | Омск
-#EXTGRP:РФ / Общие
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Орфей
-#EXTGRP:РФ / Общие
-http://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3
-#EXTINF:-1 group-title="РФ / Общие",Осетия Ирыстон | Владикавказ
-#EXTGRP:РФ / Общие
-https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_IRISTON/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОСН
-#EXTGRP:РФ / Общие
-https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТВ | Сахалинская область
-#EXTGRP:РФ / Общие
-https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТВ | Свердловская область
-#EXTGRP:РФ / Общие
-https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТВ | Челябинск
-#EXTGRP:РФ / Общие
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТВ Екатеринбург
-#EXTGRP:РФ / Общие
-https://vd.obltv.ru/watch/air_hd.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТВ Приморье | Приморский край
-#EXTGRP:РФ / Общие
-https://s91030.cdn.ngenix.net/hls/CH_R25_OTV/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ОТР
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ОТС | Новосибирск
-#EXTGRP:РФ / Общие
-https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_OTS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Охотник и рыболов
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
-#EXTINF:-1 group-title="РФ / Общие",ОшТВ | Кыргызстан
-#EXTGRP:РФ / Общие
-http://212.42.117.34:8080/hls/OshTV.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Панорама
-#EXTGRP:РФ / Общие
-http://listen.teploe.net:8100/6926
-#EXTINF:-1 group-title="РФ / Общие",Панорама | Тверская область
-#EXTGRP:РФ / Общие
-https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первое (Украина)
-#EXTGRP:РФ / Общие
-http://195.138.81.134:8000/radio1-256
 #EXTINF:-1 group-title="РФ / Общие",Первый
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +1
-#EXTGRP:РФ / Общие
-https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_1TV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +3
-#EXTGRP:РФ / Общие
-https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +5
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +6
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Первый +8
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Первый -1
 #EXTGRP:РФ / Общие
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
@@ -980,678 +71,57 @@ http://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_PERV_TUL/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Первый Ярославский
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/b7d879feefadde4e04e516dde89012cd/index.m3u8?s=FHRhVMWnpmL22Y-ZI-E9zg&e=2097192867
-#EXTINF:-1 group-title="РФ / Общие",Пи
-#EXTGRP:РФ / Общие
-http://cdn.pifm.ru/mp3
-#EXTINF:-1 group-title="РФ / Общие",Пика
-#EXTGRP:РФ / Общие
-https://radio.pika-fm.ru:8443/pika.fm
-#EXTINF:-1 group-title="РФ / Общие",Пионер
-#EXTGRP:РФ / Общие
-https://listen10.myradio24.com/pionerfm
-#EXTINF:-1 group-title="РФ / Общие",По реальным событиям
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Поддержи плейлист на dalink.to/ngrch
-#EXTGRP:РФ / Общие
-https://ngrch.github.io/iptv/donate.mp4
-#EXTINF:-1 group-title="РФ / Общие",Подростковое
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/podrostki/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Популярная Классика (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://icecast-radioclassica.cdnvideo.ru/radioclassica
-#EXTINF:-1 group-title="РФ / Общие",Православное (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://radio-spb.rusk.ru:8000/stream
-#EXTINF:-1 group-title="РФ / Общие",Приключенческие
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=ULPyQ2f3fpN-CGwTV8FzvQ&e=2097192838
-#EXTINF:-1 group-title="РФ / Общие",Прима | Красноярск
-#EXTGRP:РФ / Общие
-https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Приморская волна (Артем)
-#EXTGRP:РФ / Общие
-http://inhold.org:8000/primvolna-artem
-#EXTINF:-1 group-title="РФ / Общие",ПРНК
-#EXTGRP:РФ / Общие
-https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Про бизнес
-#EXTGRP:РФ / Общие
-https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Про животных
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Про жизнь | Кемеровская область
-#EXTGRP:РФ / Общие
-https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_PROJIZN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Продвижение
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=ERPT-86kHvPJ8wnGeuv8Lg&e=2097192860
-#EXTINF:-1 group-title="РФ / Общие",Продвижение | Астрахань
-#EXTGRP:РФ / Общие
-https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R03_PRO_ASTRAKHAN/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Продвижение | Омск
-#EXTGRP:РФ / Общие
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Пятница
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятница +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятница +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятница +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Пятый
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятый +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятый +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Пятый +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Р40 | Ярославская область
-#EXTGRP:РФ / Общие
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Радио Москвы
-#EXTGRP:РФ / Общие
-http://icecast.vgtrk.cdnvideo.ru/moscowtalk128
-#EXTINF:-1 group-title="РФ / Общие",Радио России (2)
-#EXTGRP:РФ / Общие
-http://radio.sevstar.net:8000/radio-rossii
-#EXTINF:-1 group-title="РФ / Общие",Радонеж
-#EXTGRP:РФ / Общие
-https://icecast-radonezh.cdnvideo.ru/rad128
-#EXTINF:-1 group-title="РФ / Общие",Радость моя
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
-#EXTINF:-1 group-title="РФ / Общие",РГВК Дагестан
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=vcGIQWFGh47OndmFYas--w&e=2097192848
-#EXTINF:-1 group-title="РФ / Общие",Ребячья республика (Тюмень)
-#EXTGRP:РФ / Общие
-http://live.radio7.su:9000/deti256
-#EXTINF:-1 group-title="РФ / Общие",Регион 29 | Архангельск
-#EXTGRP:РФ / Общие
-https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рекорд
-#EXTGRP:РФ / Общие
-http://icecast-record.cdnvideo.ru/record
-#EXTINF:-1 group-title="РФ / Общие",Рекорд Chill-Out
-#EXTGRP:РФ / Общие
-https://hls-01-radiorecord.hostingradio.ru/record-chil/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рекорд Deep
-#EXTGRP:РФ / Общие
-https://hls-01-radiorecord.hostingradio.ru/record-deep/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рекорд Gold
-#EXTGRP:РФ / Общие
-https://hls-01-radiorecord.hostingradio.ru/record-gold/playlist.m3u8
 #EXTINF:-1 group-title="РФ / Общие",РЕН ТВ
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",РЕН ТВ +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",РЕН ТВ +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",РЕН ТВ +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Репортер 73 | Ульяновск
-#EXTGRP:РФ / Общие
-https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ретро
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/retro-kino/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ретро Аниме
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017
-#EXTINF:-1 group-title="РФ / Общие",РЖД
-#EXTGRP:РФ / Общие
-http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рик и Морти
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871
-#EXTINF:-1 group-title="РФ / Общие",РИМ | Свердловская область
-#EXTGRP:РФ / Общие
-https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RIM_URAL_KURAL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рифей
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=7e16kFowncLriG9eElNY7g&e=2070623512
-#EXTINF:-1 group-title="РФ / Общие",Рифей | Пермь
-#EXTGRP:РФ / Общие
-https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Рок Арсенал (Екатеринбург)
-#EXTGRP:РФ / Общие
-http://online.rockarsenal.ru:8000/rockarsenal
-#EXTINF:-1 group-title="РФ / Общие",Рокс (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://icecast.radiorocks.cdnvideo.ru/roks.stream
-#EXTINF:-1 group-title="РФ / Общие",Роксана (Уфа)
-#EXTGRP:РФ / Общие
-http://listen1.myradio24.com/2761
-#EXTINF:-1 group-title="РФ / Общие",Романтика
-#EXTGRP:РФ / Общие
-http://23.105.238.4/gpm-romantika495.aacp
-#EXTINF:-1 group-title="РФ / Общие",Романтические комедии
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Российские комедии
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/russkie-komedii/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Российское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/rossiyskoe/index.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Россия 1
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия 1 +1
-#EXTGRP:РФ / Общие
-http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия 1 +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия 1 +3
-#EXTGRP:РФ / Общие
-http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия 1 +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия 1 +5
-#EXTGRP:РФ / Общие
-https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_UUDE_ROSSIA1_ULAN/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Россия 1 -1
 #EXTGRP:РФ / Общие
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_KLGR_ROSSIA1/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Россия К
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия К +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия К +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия К +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Россия РТР
-#EXTGRP:РФ / Общие
-https://streaming.thestream.cyou/live/211.m3u8
-#EXTINF:-1 group-title="РФ / Общие",РТВ HD
-#EXTGRP:РФ / Общие
-https://e10-ll.facecast.net/rtv/0.m3u8
-#EXTINF:-1 group-title="РФ / Общие",РТС | Хакасия
-#EXTGRP:РФ / Общие
-https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Русский панк
-#EXTGRP:РФ / Общие
-http://79.120.77.11:8000/punkru
-#EXTINF:-1 group-title="РФ / Общие",Русский Север | Вологодская область
-#EXTGRP:РФ / Общие
-https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Русское
-#EXTGRP:РФ / Общие
-http://rusradio.hostingradio.ru/rusradio96.aacp
-#EXTINF:-1 group-title="РФ / Общие",Русь | Кострома
-#EXTGRP:РФ / Общие
-https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",С1 | Сургут
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_C1_URAL_SUR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",С86 | Сургут
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TELEKANAL86/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Салям | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R02_SALYAM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Самара 24 | Самарская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Самара ГИС | Самарская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_SAMARAGIS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Самарское Губернское (Самара)
-#EXTGRP:РФ / Общие
-http://46.20.71.66:8000/fm
-#EXTINF:-1 group-title="РФ / Общие",Самотлор Нижневартовск
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=BjTXYMpk35RtIPxXnEOKzA&e=2097192861
-#EXTINF:-1 group-title="РФ / Общие",Сампо | Карелия
-#EXTGRP:РФ / Общие
-http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Сангат
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jov-SkwDhZHcTs2ieF2vmw&e=2097192852
-#EXTINF:-1 group-title="РФ / Общие",Саратов 24
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=tX9WziVdJoZsMgxZPqIVMQ&e=2097192854
-#EXTINF:-1 group-title="РФ / Общие",Саратов 24 | Саратовская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Саров 24 HD
-#EXTGRP:РФ / Общие
-http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Саров 24 | Нижегородская область
-#EXTGRP:РФ / Общие
-https://serv30.vintera.tv/sarov/sarov_stream/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Сваты
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/eshe-svaty/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Свое | Пермь
-#EXTGRP:РФ / Общие
-https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SVOETV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Свое Ставрополь
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=bKt4uDI3D1C9QhS1M_rV1w&e=2097192859
-#EXTINF:-1 group-title="РФ / Общие",Седьмое небо (Псков)
-#EXTGRP:РФ / Общие
-http://91.201.117.219:8000/stream
-#EXTINF:-1 group-title="РФ / Общие",Сейм | Курская область
-#EXTGRP:РФ / Общие
-https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Сектор - 90s
-#EXTGRP:РФ / Общие
-http://89.223.45.5:8000/next-160
-#EXTINF:-1 group-title="РФ / Общие",Сектор - Progressive
-#EXTGRP:РФ / Общие
-http://89.223.45.5:8000/progressive-160
-#EXTINF:-1 group-title="РФ / Общие",Сектор - Space
-#EXTGRP:РФ / Общие
-http://89.223.45.5:8000/space-160
-#EXTINF:-1 group-title="РФ / Общие",Сибирь
-#EXTGRP:РФ / Общие
-http://stream.radiosibir.ru:8090/HQ
-#EXTINF:-1 group-title="РФ / Общие",Смайл
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
 #EXTINF:-1 group-title="РФ / Общие",Смотри
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=VPDnqFxViU_MBBChUm26uA&e=2097192875
-#EXTINF:-1 group-title="РФ / Общие",Советские комедии
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Советское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/sovetskoe/index.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Солнце
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Солнце +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Солнце +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Солнце +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Сочи 24 | Краснодарский край
-#EXTGRP:РФ / Общие
-https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Союзный
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105
 #EXTINF:-1 group-title="РФ / Общие",Спас
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Спас +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Спас +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Спутник (Уфа)
-#EXTGRP:РФ / Общие
-http://radio.mediacdn.ru/sputnik_fm.mp3
-#EXTINF:-1 group-title="РФ / Общие",Старое
-#EXTGRP:РФ / Общие
-http://staroeradio.ru:8000/ices128
 #EXTINF:-1 group-title="РФ / Общие",СТС
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",СТС +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",СТС +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",СТС +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",СТС Love
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",СТС Love +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",СТС Love +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Суббота
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Суббота +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Суббота +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Суббота +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Супергерои
 #EXTGRP:РФ / Общие
 https://live.antenna-tv.com/supergeroi/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Супердискотека 90-х
-#EXTGRP:РФ / Общие
-https://radiorecord.hostingradio.ru/sd9096.aacp
-#EXTINF:-1 group-title="РФ / Общие",Сургут 1
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=KJq4UAPUOVmKgvriXl4Yow&e=2097192846
-#EXTINF:-1 group-title="РФ / Общие",Сургут 24 | Сургут
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Сургут 86
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=JyokDm78D06GQcrqz_4zRA&e=2097192845
-#EXTINF:-1 group-title="РФ / Общие",Таврия
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=zuK80kfbeD6VnAtPkEe3qw&e=2097192849
-#EXTINF:-1 group-title="РФ / Общие",Тагил | Свердловская область
-#EXTGRP:РФ / Общие
-https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TAGILTV_URAL_TAG/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тайна
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490
-#EXTINF:-1 group-title="РФ / Общие",Такт 24 | Курская область
-#EXTGRP:РФ / Общие
-https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_TAKT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тамыр | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R03_TAMYRTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Татарстан 24
-#EXTGRP:РФ / Общие
-https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R02_EFIR24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТБВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=MH9G2wDk59In-MuYzFD-8A&e=2097192865
-#EXTINF:-1 group-title="РФ / Общие",ТВ Центр +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ Центр +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ Центр +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ-21+ | Мурманск
-#EXTGRP:РФ / Общие
-https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ-ИН | Челябинск
-#EXTGRP:РФ / Общие
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ТВ3
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ3 +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ3 +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ3 +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВ7 | Хакасия
-#EXTGRP:РФ / Общие
-https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тверской проспект | Тверская область
-#EXTGRP:РФ / Общие
-https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТВК | Красноярск
-#EXTGRP:РФ / Общие
-http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Твоё ТВ - Юмор v3
-#EXTGRP:РФ / Общие
-https://tvoetv.space/tvoetv_humor/mpegts
-#EXTINF:-1 group-title="РФ / Общие",Твоё ТВ HD v1
-#EXTGRP:РФ / Общие
-http://tvoetv.space:8080/tvoetv/mpegts?token=MkP9_m4vd1
-#EXTINF:-1 group-title="РФ / Общие",Твоё ТВ HD v4
-#EXTGRP:РФ / Общие
-https://tvoetv.space/tvoetv/mpegts
-#EXTINF:-1 group-title="РФ / Общие",Твоё ТВ HD v7
-#EXTGRP:РФ / Общие
-https://tvoetv.space/tvoetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Теледом
-#EXTGRP:РФ / Общие
-http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Телемикс | Приморский край
-#EXTGRP:РФ / Общие
-https://s91030.cdn.ngenix.net/hls/CH_R25_TMX/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тео ТВ
-#EXTGRP:РФ / Общие
-https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тивиком | Бурятия
-#EXTGRP:РФ / Общие
-https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТКР | Рязань
-#EXTGRP:РФ / Общие
-https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_TKP/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТМК
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=dm6Nqb_P_mvy8bYeZOaa-g&e=2097192858
-#EXTINF:-1 group-title="РФ / Общие",ТНВ | Татарстан
-#EXTGRP:РФ / Общие
-https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНР24 | Нижневартовск
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ТНТ HD
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
 #EXTINF:-1 group-title="РФ / Общие",ТНТ4
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ4 +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ4 +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ТНТ4 +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тобольское время | Тюмень
-#EXTGRP:РФ / Общие
-http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Толк
-#EXTGRP:РФ / Общие
-https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тольятти 24 | Самарская область
-#EXTGRP:РФ / Общие
-https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Томский Благовест (Томск)
-#EXTGRP:РФ / Общие
-http://176.65.38.3:8000/;
-#EXTINF:-1 group-title="РФ / Общие",Томское время | Томская область
-#EXTGRP:РФ / Общие
-https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_TOMSKVREMIA/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тонус
-#EXTGRP:РФ / Общие
-http://194.143.148.28:8080/Mir24/mpegts
-#EXTINF:-1 group-title="РФ / Общие",Триллеры
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=ok_oVy96apx5Uw4nxoNaRg&e=2097192836
-#EXTINF:-1 group-title="РФ / Общие",ТСТ | Иркутская область
-#EXTGRP:РФ / Общие
-https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_TST/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Тува 24 | Тыва
-#EXTGRP:РФ / Общие
-http://s93498.cdn.ngenix.net/hls/CH_R01_TUVA24/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Туган Тел | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R01_TUGANTEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Турецкие
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=xdPi_9pydUFWtUSM9mDXlw&e=2097192838
-#EXTINF:-1 group-title="РФ / Общие",Тюменское время | Тюмень
-#EXTGRP:РФ / Общие
-https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Украинская Песня (Украина)
-#EXTGRP:РФ / Общие
-http://listen6.myradio24.com:9000/50904
-#EXTINF:-1 group-title="РФ / Общие",УРАЛ1 | Челябинск
-#EXTGRP:РФ / Общие
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Учалы | Башкортостан
-#EXTGRP:РФ / Общие
-https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Фантастические
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=AwgdWb4y1wVDpb9u701u2A&e=2097192837
-#EXTINF:-1 group-title="РФ / Общие",ФМ-на Дону (Ростов-на-Дону)
-#EXTGRP:РФ / Общие
-http://radio.mediacdn.ru/fm_na_donu.mp3
-#EXTINF:-1 group-title="РФ / Общие",Фэнтези
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ObNaen1EwL-_0h97xteiEw&e=2097192835
-#EXTINF:-1 group-title="РФ / Общие",Хорошего Настроения (Хабаровск)
-#EXTGRP:РФ / Общие
-http://188.93.129.110:8000/fm1018
-#EXTINF:-1 group-title="РФ / Общие",Царьград
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=IMI9m6TrXbpAFzVtl69n1w&e=2097192864
-#EXTINF:-1 group-title="РФ / Общие",Чаваш ЕН | Чувашия
-#EXTGRP:РФ / Общие
-https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Че
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Че +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Че +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Че +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Чипльдук
-#EXTGRP:РФ / Общие
-http://radio.4duk.ru/4duk256.mp3
-#EXTINF:-1 group-title="РФ / Общие",Шаян
-#EXTGRP:РФ / Общие
-http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Шок (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://spb.radioshock.ru:80/radioshock
-#EXTINF:-1 group-title="РФ / Общие",Шоколад
-#EXTGRP:РФ / Общие
-http://choco.hostingradio.ru:10010/fm
-#EXTINF:-1 group-title="РФ / Общие",Шория (Таштагол)
-#EXTGRP:РФ / Общие
-http://193.254.227.55:8000/Radio-LineIn
-#EXTINF:-1 group-title="РФ / Общие",Шпионское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/shpionskoe/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Экранизации
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/ekranizacii/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Экспресс | Пенза
-#EXTGRP:РФ / Общие
-https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_EXPRESS/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Экшн
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=T9j2a6h8_cNSDG5h-3oPVw&e=2097192837
-#EXTINF:-1 group-title="РФ / Общие",Эльдорадио (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://emgspb.hostingradio.ru/eldoradio128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Эрмитаж (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://hermitage.hostingradio.ru/hermitage128.mp3
-#EXTINF:-1 group-title="РФ / Общие",Эфир | Татарстан
-#EXTGRP:РФ / Общие
-http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ю
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ю +2
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ю +4
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ю +7
-#EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Юганск | ХМАО-Югра
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_YUGANSK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Югра
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=xzrLA7a3vyzxNvQmUUCYhg&e=2097192847
-#EXTINF:-1 group-title="РФ / Общие",Югра | ХМАО-Югра
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_URAL_SUR/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Югра Тревел | Сургут
-#EXTGRP:РФ / Общие
-https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Юлдаш (Уфа)
-#EXTGRP:РФ / Общие
-http://radio.mediacdn.ru/uldash.mp3
-#EXTINF:-1 group-title="РФ / Общие",Юнитон (Новосибирск)
-#EXTGRP:РФ / Общие
-http://online.uniton.ru:8300/RadioUniton192
-#EXTINF:-1 group-title="РФ / Общие",Юрган Коми
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=k5ZTlYXrYvjpnlmSuv3P7A&e=2097192864
-#EXTINF:-1 group-title="РФ / Общие",ЮТВ | Чувашия
-#EXTGRP:РФ / Общие
-https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ЮУРГУ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60jSLL3FiMyPniziz_mSwQ&e=2097192846
-#EXTINF:-1 group-title="РФ / Общие",Якутия 24
-#EXTGRP:РФ / Общие
-http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Якутия 24 | Якутия
-#EXTGRP:РФ / Общие
-https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Ямал
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nLi8JiM-U93nAtcqryZUnw&e=2097192866
-#EXTINF:-1 group-title="РФ / Общие",Ямал | Ямало-Ненецкий АО
-#EXTGRP:РФ / Общие
-https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ЯПервый | Ярославская область
 #EXTGRP:РФ / Общие
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Японское
-#EXTGRP:РФ / Общие
-https://live.antenna-tv.com/yaponskoe/index.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ЯсенБит (Санкт-Петербург)
-#EXTGRP:РФ / Общие
-http://radio.yasenbit.net:8000/yasenbit192k
 #EXTINF:-1 group-title="Беларусь",HIPHOPBY (Беларусь)
 #EXTGRP:Беларусь
 http://online.hiphop.by:9000/8000
@@ -1790,6 +260,9 @@ https://kino-1.catcast.tv/content/40427/index.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",Дом Кино
 #EXTGRP:Кино и Сериалы
 https://streaming.thestream.cyou/live/44.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Драматические
+#EXTGRP:Кино и Сериалы
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Tvvz87JNiWE2MowBQLIf3g&e=2097192840
 #EXTINF:-1 group-title="Кино и Сериалы",КАДР Боевик
 #EXTGRP:Кино и Сериалы
 https://live.antenna-tv.com/kadr-boevik/index.m3u8
@@ -1808,6 +281,12 @@ https://live.antenna-tv.com/kadr-melodrama/index.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",КАДР Родное
 #EXTGRP:Кино и Сериалы
 https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",КАДР Советское
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",КАДР Триллер
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/kadr-triller/index.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",КАДР Ужасы
 #EXTGRP:Кино и Сериалы
 https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
@@ -1835,12 +314,30 @@ http://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",Победа
 #EXTGRP:Кино и Сериалы
 https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Ретро
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Ретро Аниме
+#EXTGRP:Кино и Сериалы
+https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=yDFQpHfM6TUJZujmv5mu8g&e=2095679017
+#EXTINF:-1 group-title="Кино и Сериалы",Сказки
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/skazki/index.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",Советские детективы
 #EXTGRP:Кино и Сериалы
 https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Советские комедии
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 group-title="Кино и Сериалы",Советское
+#EXTGRP:Кино и Сериалы
+https://live.antenna-tv.com/sovetskoe/index.m3u8
 #EXTINF:-1 group-title="Кино и Сериалы",Твой кинотеатр
 #EXTGRP:Кино и Сериалы
 https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=-s-Va3Ej8ckmiU3AMvDbpQ&e=2097192843
+#EXTINF:-1 group-title="Кино и Сериалы",Триллеры
+#EXTGRP:Кино и Сериалы
+https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=ok_oVy96apx5Uw4nxoNaRg&e=2097192836
 #EXTINF:-1 group-title="Кино и Сериалы",Ужасы
 #EXTGRP:Кино и Сериалы
 https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=ng8Jm6ShNeAwOG-DHvHlHQ&e=2097192836
@@ -1871,15 +368,6 @@ https://live.antenna-tv.com/kadr-mult/index.m3u8
 #EXTINF:-1 group-title="Детские",Карусель
 #EXTGRP:Детские
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:-1 group-title="Детские",Карусель +2
-#EXTGRP:Детские
-https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
-#EXTINF:-1 group-title="Детские",Карусель +4
-#EXTGRP:Детские
-https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
-#EXTINF:-1 group-title="Детские",Карусель +7
-#EXTGRP:Детские
-https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
 #EXTINF:-1 group-title="Детские",Карусель Int
 #EXTGRP:Детские
 https://streaming.thestream.cyou/live/232-req_offset_28000000-req_window_0-1k_v5.m3u8
@@ -1892,9 +380,9 @@ https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=1B
 #EXTINF:-1 group-title="Детские",Мультимейшин
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=fF8kTTy4tz4TAYspwEunTA&e=2097192872
-#EXTINF:-1 group-title="Детские",Сказки
+#EXTINF:-1 group-title="Детские",Радость моя
 #EXTGRP:Детские
-https://live.antenna-tv.com/skazki/index.m3u8
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=EghdTSCn4GrKfbkuc2r8Pg&e=2097192873
 #EXTINF:-1 group-title="Детские",Старое - Детское
 #EXTGRP:Детские
 http://195.91.237.50:8000/detskoe128
@@ -1904,6 +392,9 @@ http://rtmp.one.by:2300
 #EXTINF:-1 group-title="Музыка",FON Music ТНТ
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=iU4YXy-AbJlY1AzOMQaHRA&e=2097192877
+#EXTINF:-1 group-title="Музыка",Record Супердискотека 90х
+#EXTGRP:Музыка
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=ZRNZwWe2g3iBYIhmwRB4Ew&e=2097192879
 #EXTINF:-1 group-title="Музыка",RU.TV РУ.ТВ
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA
@@ -1922,15 +413,6 @@ https://live.antenna-tv.com/kadr-hity/index.m3u8
 #EXTINF:-1 group-title="Музыка",Муз ТВ
 #EXTGRP:Музыка
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-#EXTINF:-1 group-title="Музыка",Муз ТВ +2
-#EXTGRP:Музыка
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
-#EXTINF:-1 group-title="Музыка",Муз ТВ +4
-#EXTGRP:Музыка
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
-#EXTINF:-1 group-title="Музыка",Муз ТВ +7
-#EXTGRP:Музыка
-https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
 #EXTINF:-1 group-title="Музыка",МузСоюз
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/d1dff14680d4c84e27908983375f7e89/index.m3u8?s=26qwjkNpgq6qh4PE6rkB2A&e=2097192879
@@ -1949,9 +431,27 @@ http://cdn.ntv.ru/th_hit/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыка",Первый музыкальный
 #EXTGRP:Музыка
 http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:-1 group-title="Музыка",Популярная Классика (Санкт-Петербург)
+#EXTGRP:Музыка
+http://icecast-radioclassica.cdnvideo.ru/radioclassica
+#EXTINF:-1 group-title="Музыка",Рок Арсенал (Екатеринбург)
+#EXTGRP:Музыка
+http://online.rockarsenal.ru:8000/rockarsenal
+#EXTINF:-1 group-title="Музыка",Рокс (Санкт-Петербург)
+#EXTGRP:Музыка
+http://icecast.radiorocks.cdnvideo.ru/roks.stream
+#EXTINF:-1 group-title="Музыка",Роксана (Уфа)
+#EXTGRP:Музыка
+http://listen1.myradio24.com/2761
 #EXTINF:-1 group-title="Музыка",Старое - Музыка
 #EXTGRP:Музыка
 http://195.91.237.50:8000/music128
+#EXTINF:-1 group-title="Музыка",Супердискотека 90-х
+#EXTGRP:Музыка
+https://radiorecord.hostingradio.ru/sd9096.aacp
+#EXTINF:-1 group-title="Музыка",Украинская Песня (Украина)
+#EXTGRP:Музыка
+http://listen6.myradio24.com:9000/50904
 #EXTINF:-1 group-title="Музыка",Хит
 #EXTGRP:Музыка
 http://hitfm.hostingradio.ru/hitfm128.mp3
@@ -1970,12 +470,24 @@ https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные и Новости",Еда
 #EXTGRP:Познавательные и Новости
 http://88.218.242.237:8001/eda
+#EXTINF:-1 group-title="Познавательные и Новости",Загородная Жизнь
+#EXTGRP:Познавательные и Новости
+http://185.57.68.33/40/mpegts
+#EXTINF:-1 group-title="Познавательные и Новости",Загородный
+#EXTGRP:Познавательные и Новости
+https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=nNi6Vi3LAzZ-WDqSK3z29g&e=2096890201
 #EXTINF:-1 group-title="Познавательные и Новости",Известия | Воронеж
 #EXTGRP:Познавательные и Новости
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_IZVESTIYA/variant.m3u8
 #EXTINF:-1 group-title="Познавательные и Новости",КАДР История
 #EXTGRP:Познавательные и Новости
 https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1 group-title="Познавательные и Новости",КАДР Природа
+#EXTGRP:Познавательные и Новости
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
+#EXTINF:-1 group-title="Познавательные и Новости",Космос и будущее
+#EXTGRP:Познавательные и Новости
+https://live.antenna-tv.com/kosmos/index.m3u8
 #EXTINF:-1 group-title="Познавательные и Новости",Мир 24
 #EXTGRP:Познавательные и Новости
 https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=bLMjAsexovTKYEgEEssu5Q&e=2097192857
@@ -2000,6 +512,1494 @@ https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
 #EXTINF:-1 group-title="Познавательные и Новости",Среда
 #EXTGRP:Познавательные и Новости
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=-O-Abonlwf-bYzT5hrypYg&e=2070623505
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +1 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +2 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +3 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +4 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +5 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +6 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +7 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +8 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-1 +9 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-K +2 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-K +4 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Russia-K +7 (1080p)
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Домашний +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Домашний +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Домашний +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Звезда +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Звезда +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Звезда +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Карусель +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Карусель +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Карусель +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Мир +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Мир +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Мир +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Муз ТВ +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Муз ТВ +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Муз ТВ +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",НТВ +1
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",НТВ +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",НТВ +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",НТВ +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +1
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_1TV/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +3
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +5
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +6
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Первый +8
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятница +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятница +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятница +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятый +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятый +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Пятый +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",РЕН ТВ +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",РЕН ТВ +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",РЕН ТВ +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия 1 +1
+#EXTGRP:РФ / Плюсовые (+1...+9)
+http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия 1 +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия 1 +3
+#EXTGRP:РФ / Плюсовые (+1...+9)
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия 1 +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия 1 +5
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_UUDE_ROSSIA1_ULAN/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия К +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия К +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Россия К +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Солнце +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Солнце +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Солнце +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Спас +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Спас +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",СТС +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",СТС +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",СТС +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",СТС Love +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",СТС Love +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Суббота +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Суббота +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Суббота +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ Центр +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ Центр +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ Центр +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ3 +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ3 +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТВ3 +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ4 +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ4 +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",ТНТ4 +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Че +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Че +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Че +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Ю +2
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Ю +4
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
+#EXTINF:-1 group-title="РФ / Плюсовые (+1...+9)",Ю +7
+#EXTGRP:РФ / Плюсовые (+1...+9)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",1 КБР | Нальчик
+#EXTGRP:Региональные (РФ)
+https://rt-sth-nalch-htlive.cdn.ngenix.net/hls/CH_R01_KBR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",10 (Петрозаводск)
+#EXTGRP:Региональные (РФ)
+http://ic.radio10.live/stream.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",10 Новокузнецк
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=cTa5paUkUsRWerAc78AGEA&e=2097192869
+#EXTINF:-1 group-title="Региональные (РФ)",107 (Краснодар)
+#EXTGRP:Региональные (РФ)
+http://62.183.34.109:8000/radio107_320.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",11 канал | Пенза
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R03_NASHDOM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",12 канал | Вологодская область
+#EXTGRP:Региональные (РФ)
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",12 канал | Омск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",12 Череповец
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
+#EXTINF:-1 group-title="Региональные (РФ)",2 (Хабаровск)
+#EXTGRP:Региональные (РФ)
+http://212.19.18.133:8000/stream
+#EXTINF:-1 group-title="Региональные (РФ)",3 (Омск)
+#EXTGRP:Региональные (РФ)
+http://81.23.194.18:8010/radio3.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",31 канал | Челябинск
+#EXTGRP:Региональные (РФ)
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",4 Екатеринбург
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
+#EXTINF:-1 group-title="Региональные (РФ)",4 канал | Свердловская область
+#EXTGRP:Региональные (РФ)
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",41 Регион
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/aff0a2b356d2e1eef55bdb868be4dcc3/index.m3u8?s=c2yyGKxGXD8F4Aak8ZFqag&e=2097192850
+#EXTINF:-1 group-title="Региональные (РФ)",41 Регион | Камчатский край
+#EXTGRP:Региональные (РФ)
+https://s14131.cdn.ngenix.net/hls/CH_R02_41REG_OTT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",450 Губерния | Самарская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",54 (Новосибирск)
+#EXTGRP:Региональные (РФ)
+http://91.202.68.50:8000/;stream.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",6 ТВ | Хабаровский край
+#EXTGRP:Региональные (РФ)
+https://s97982.cdn.ngenix.net/hls/CH_R27_6TV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",7 канал | Красноярск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",78 Санкт-Петербург
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/bbf23277dbd0dd0e6a623526d4c3f8c9/index.m3u8?s=CxmCR-oF7gbAov_ctRHFUQ&e=2097192853
+#EXTINF:-1 group-title="Региональные (РФ)",8 канал | Владивосток
+#EXTGRP:Региональные (РФ)
+https://s91030.cdn.ngenix.net/hls/CH_R01_OTT8KANAL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",8 канал | Красноярск
+#EXTGRP:Региональные (РФ)
+http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",8 канал | Новосибирск
+#EXTGRP:Региональные (РФ)
+http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_8CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Cartoon Classics (Russia)
+#EXTGRP:Региональные (РФ)
+http://88.218.242.237:8001/Cartoon_Classics
+#EXTINF:-1 group-title="Региональные (РФ)",CGTN Russian (1080p)
+#EXTGRP:Региональные (РФ)
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",CGTN Русский
+#EXTGRP:Региональные (РФ)
+https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Channel 10 (Russia) (576i)
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
+#EXTINF:-1 group-title="Региональные (РФ)",Channel One (Russia) Europa (1080p)
+#EXTGRP:Региональные (РФ)
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",DW Russian (1080p)
+#EXTGRP:Региональные (РФ)
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",GLN 24 (Геленджик)
+#EXTGRP:Региональные (РФ)
+http://serv25.vintera.tv:8081/gelendzhik/stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",GLN 24 | Краснодарский край
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/gelendzhik/stream_1/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Kino 1 [Not 24/7]
+#EXTGRP:Региональные (РФ)
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Kino Jam
+#EXTGRP:Региональные (РФ)
+https://kinowalk.hopto.org/kinojam_live
+#EXTINF:-1 group-title="Региональные (РФ)",Kinoseriya (576p)
+#EXTGRP:Региональные (РФ)
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Региональные (РФ)",Mix (Хабаровск)
+#EXTGRP:Региональные (РФ)
+http://radio.gubernia.com:8000/radio4
+#EXTINF:-1 group-title="Региональные (РФ)",Muzyka Kino [Not 24/7]
+#EXTGRP:Региональные (РФ)
+https://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Nano Нано
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=CKjoIbQCKuJ6HQwRjUmx9A&e=2097153912
+#EXTINF:-1 group-title="Региональные (РФ)",Next | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Radio 1 (Russia) (720p) [Geo-blocked]
+#EXTGRP:Региональные (РФ)
+https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Record Russian Hits
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=2N-GVQLxrgun3Tq-9KpW7Q&e=2097192880
+#EXTINF:-1 group-title="Региональные (РФ)",Record Russian Mix
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=UeclMkCt9HOa_cbwAbgWew&e=2097192882
+#EXTINF:-1 group-title="Региональные (РФ)",Record Гоп
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=liMqFY6CjJpx1A66pqfLNw&e=2097192881
+#EXTINF:-1 group-title="Региональные (РФ)",Revolution (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://revolutionradio.ru:8000/live.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",RTД (3)
+#EXTGRP:Региональные (РФ)
+https://streaming.thestream.cyou/live/554.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Russia-24 (1080p)
+#EXTGRP:Региональные (РФ)
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Russia-K HD (1080p)
+#EXTGRP:Региональные (РФ)
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Telecafe (Russia) (720p)
+#EXTGRP:Региональные (РФ)
+https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",TV Губерния | Воронеж
+#EXTGRP:Региональные (РФ)
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_TVGUBERNIYA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",TVоя | Тюмень
+#EXTGRP:Региональные (РФ)
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Viasat Kino Comedy HD
+#EXTGRP:Региональные (РФ)
+http://777905.live.tvstitch.com/playlist.m3u8?master=249&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk4Mzcmc3Q9UzRPS1VZemNocmREQWhnSTJkTDJ5QQ==
+#EXTINF:-1 group-title="Региональные (РФ)",Viasat Kino World
+#EXTGRP:Региональные (РФ)
+http://777905.live.tvstitch.com/playlist.m3u8?master=102&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDgvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA1OTk5NDcmc3Q9N3ROblpCZy02WTBka1RuekRIZjU0QQ==
+#EXTINF:-1 group-title="Региональные (РФ)",Абакан 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508
+#EXTINF:-1 group-title="Региональные (РФ)",Авторадио
+#EXTGRP:Региональные (РФ)
+http://23.105.238.4/gpm-avtoradio495.aacp
+#EXTINF:-1 group-title="Региональные (РФ)",Аист | Иркутская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AIST/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Аист | Орехово-Зуево
+#EXTGRP:Региональные (РФ)
+http://141.101.205.134:8080/hls/tvaist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Актис | Иркутская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AKTIS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Алмазный край
+#EXTGRP:Региональные (РФ)
+http://stream.almaz-media.tv:8081/hls/720.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Алмазный край | Якутия
+#EXTGRP:Региональные (РФ)
+https://s34351.cdn.ngenix.net/hls/CH_R14_ALMAZNYJKRAJHD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Андийцы
+#EXTGRP:Региональные (РФ)
+https://v2.catcast.tv/content/34114/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Анимач
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=ZuJleoGubSKY3TuSmH3gKA&e=2097407852
+#EXTINF:-1 group-title="Региональные (РФ)",АОТВ | Амурская область
+#EXTGRP:Региональные (РФ)
+https://s84942.cdn.ngenix.net/hls/CH_R28_AOT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Аригус
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/5d9273a93631b87a3bbdc883bb3a58cb/index.m3u8?s=tc9B8686xgu6OBxoctdxNQ&e=2097192855
+#EXTINF:-1 group-title="Региональные (РФ)",Аригус | Бурятия
+#EXTGRP:Региональные (РФ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ARIGUS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Арис 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=92J55630qJZPz9iiIJZpVw&e=2076071194
+#EXTINF:-1 group-title="Региональные (РФ)",Арис 24 | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/test/aris/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Арктик | Мурманск
+#EXTGRP:Региональные (РФ)
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Армия (Украина)
+#EXTGRP:Региональные (РФ)
+http://212.26.132.129:8000/ArmyFM
+#EXTINF:-1 group-title="Региональные (РФ)",Архыз 24 Light | Карачаево-Черкесия
+#EXTGRP:Региональные (РФ)
+http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Архыз 24 | Карачаево-Черкесия
+#EXTGRP:Региональные (РФ)
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Астрахань 24 | Астрахань
+#EXTGRP:Региональные (РФ)
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",АТВ | Бурятия
+#EXTGRP:Региональные (РФ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",АТВ | Ставрополь
+#EXTGRP:Региональные (РФ)
+http://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_ATV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Ашкадар (Уфа)
+#EXTGRP:Региональные (РФ)
+http://radio.mediacdn.ru/ashkadar.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Балтик Плюс (Калининград)
+#EXTGRP:Региональные (РФ)
+http://bp.koenig.ru:8000/Baltic_Plus_mp3_128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Барс
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/f79ff24ad16cf5f5eb52994647596d13/index.m3u8?s=ZrXipYUZHniVrAVSwMJWhQ&e=2070623501
+#EXTINF:-1 group-title="Региональные (РФ)",Барс | Иваново
+#EXTGRP:Региональные (РФ)
+https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R01_BARS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Башкортостан 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/cf7e6ad2c24ce743b5b60478c176037b/index.m3u8?s=9D7BtOowIS8D4fXWSLfI4w&e=2097192854
+#EXTINF:-1 group-title="Региональные (РФ)",Башкортостан 24 | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R02_BASHKORTOSTAN24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Белгород 24 | Белгородская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R02_BELGOROD24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Бизнес
+#EXTGRP:Региональные (РФ)
+http://bfm.hostingradio.ru:8004/fm
+#EXTINF:-1 group-title="Региональные (РФ)",Благовестие (Воронеж)
+#EXTGRP:Региональные (РФ)
+http://live.borneo.ru:8888/bv128
+#EXTINF:-1 group-title="Региональные (РФ)",Большая Азия
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/495ab964b755baa2c9fc7481a2e40f7d/index.m3u8?s=RmI8oVByTTxcF8I6RpTmbg&e=2097153913
+#EXTINF:-1 group-title="Региональные (РФ)",Борнео (Воронеж)
+#EXTGRP:Региональные (РФ)
+http://live.borneo.ru:8888/128
+#EXTINF:-1 group-title="Региональные (РФ)",Бруклин
+#EXTGRP:Региональные (РФ)
+http://stream.bfmradio.us:8070/radio
+#EXTINF:-1 group-title="Региональные (РФ)",Брянская губерния HD
+#EXTGRP:Региональные (РФ)
+https://online.guberniya.tv/hls/gub_3500K/Guberniya_HD_3500K.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Брянская Губерния | Брянск
+#EXTGRP:Региональные (РФ)
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",БСТ 24 | Братск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",БСТ Башкортостан
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/92aa15b4975d9f63c4e0b82e3b7af463/index.m3u8?s=gvH6XW_dW7Ux49dFXgZiKQ&e=2097192863
+#EXTINF:-1 group-title="Региональные (РФ)",БТВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/671239d68ada3000a154a68efa0c7813/index.m3u8?s=mCsC8-hQMnCSpeY7U1v8GQ&e=2097192866
+#EXTINF:-1 group-title="Региональные (РФ)",Буряад
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=JZHjLQHO5XUyMEbTo9eMqg&e=2097192844
+#EXTINF:-1 group-title="Региональные (РФ)",Буряад | Бурятия
+#EXTGRP:Региональные (РФ)
+http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R02_BURYAAD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Буу!
+#EXTGRP:Региональные (РФ)
+http://buu.hostingradio.ru:8005/radio
+#EXTINF:-1 group-title="Региональные (РФ)",Ваня
+#EXTGRP:Региональные (РФ)
+https://stream-msk-17.ott.tricolor.tv/dtv/id954_MSKSG-PVR-1--radio_vanya/01/plst.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Вектор | Свердловская область
+#EXTGRP:Региональные (РФ)
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Вера
+#EXTGRP:Региональные (РФ)
+http://radiovera.hostingradio.ru:8007/radiovera_128
+#EXTINF:-1 group-title="Региональные (РФ)",Ветта 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=5FidVo1wgPquAvP-zAbwug&e=2097192856
+#EXTINF:-1 group-title="Региональные (РФ)",Ветта 24 | Пермь
+#EXTGRP:Региональные (РФ)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Визави (Невинномысск)
+#EXTGRP:Региональные (РФ)
+http://94.250.249.126:8000/radio
+#EXTINF:-1 group-title="Региональные (РФ)",Властелин колец
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=_wi82-7sVmkPdTgg1dTPfw&e=2097192842
+#EXTINF:-1 group-title="Региональные (РФ)",Вместе РФ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=r8YslAvtusCqqUr9A7abNA&e=2093347118
+#EXTINF:-1 group-title="Региональные (РФ)",Волга 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/e30732c0045af997cb7312822534522f/index.m3u8?s=zSmxr8hSl7PcCBVTba7Y5w&e=2097192853
+#EXTINF:-1 group-title="Региональные (РФ)",Волга 24 | Нижний Новгород
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R04_VREMYAN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Волга | Нижний Новгород
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Волгоград 1 | Волгоградская область
+#EXTGRP:Региональные (РФ)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R06_OTT_STH_VGRAD_VOLGOGRAD1/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Волгоград 24
+#EXTGRP:Региональные (РФ)
+http://88.87.79.40:8888/Volgograd24
+#EXTINF:-1 group-title="Региональные (РФ)",Волгоград 24 | Волгоградская область
+#EXTGRP:Региональные (РФ)
+https://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VGRAD_VOLGOGRAD24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Волейбол
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=5eCXZGvblic9uGykEPvBYw&e=2082370462
+#EXTINF:-1 group-title="Региональные (РФ)",Воскресение
+#EXTGRP:Региональные (РФ)
+https://stream-msk-06.ott.tricolor.tv/dtv/id780_MSKSG-PVR-1--Voskreseniye/01/plst.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Восток 24
+#EXTGRP:Региональные (РФ)
+http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Восток 24 | Владивосток
+#EXTGRP:Региональные (РФ)
+https://s91030.cdn.ngenix.net/hls/CH_R01_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Восточная Европа
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ВОТ | Липецкая область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Все ТВ
+#EXTGRP:Региональные (РФ)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ВсеТВ
+#EXTGRP:Региональные (РФ)
+https://kinowalk.hopto.org/maldrvsetv_live
+#EXTINF:-1 group-title="Региональные (РФ)",Вся Уфа
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504
+#EXTINF:-1 group-title="Региональные (РФ)",ВТК 41 Аргуст | Воронеж
+#EXTGRP:Региональные (РФ)
+https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Высокий рейтинг
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Вышка (Екатеринбург)
+#EXTGRP:Региональные (РФ)
+http://stream.vyshka24.ru/256
+#EXTINF:-1 group-title="Региональные (РФ)",Гамаюн
+#EXTGRP:Региональные (РФ)
+http://gamaun.online:8020/radio
+#EXTINF:-1 group-title="Региональные (РФ)",Гараж
+#EXTGRP:Региональные (РФ)
+http://213.189.208.146:8005/Garagefm192
+#EXTINF:-1 group-title="Региональные (РФ)",Гарри Поттер
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=_752QMKXNSGAzqTdbrg8cA&e=2097192842
+#EXTINF:-1 group-title="Региональные (РФ)",Гоп
+#EXTGRP:Региональные (РФ)
+https://hls-01-radiorecord.hostingradio.ru/record-gop/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Гордость
+#EXTGRP:Региональные (РФ)
+http://134.0.119.161:9090/ostankino
+#EXTINF:-1 group-title="Региональные (РФ)",Город (Екатеринбург)
+#EXTGRP:Региональные (РФ)
+http://radio.gorodfm.ru:8000/gorodfm
+#EXTINF:-1 group-title="Региональные (РФ)",Город 24 | Амурская область
+#EXTGRP:Региональные (РФ)
+https://s84942.cdn.ngenix.net/hls/CH_R28_GOROD24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Город | Рязань
+#EXTGRP:Региональные (РФ)
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R02_GOROD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Городской телеканал | Ярославская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_GTREG/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Град Петров
+#EXTGRP:Региональные (РФ)
+https://stream-msk-17.ott.tricolor.tv/dtv/id963_MSKSG-PVR-1--Grad_Petrov/01/plst.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Губерния 33
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=ASiS67uH5J5_TC5QiTGufQ&e=2097192858
+#EXTINF:-1 group-title="Региональные (РФ)",Губерния | Хабаровский край
+#EXTGRP:Региональные (РФ)
+https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Дагестан (Махачкала)
+#EXTGRP:Региональные (РФ)
+http://radio05.ru:8000/radio_dagestan_128
+#EXTINF:-1 group-title="Региональные (РФ)",Движения Первых
+#EXTGRP:Региональные (РФ)
+https://schoolradio.hostingradio.ru:18026/schoolradio128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Девятка
+#EXTGRP:Региональные (РФ)
+http://devyatka.iptv2022.com/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Девятка | Киров
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-kirov-htlive.cdn.ngenix.net/hls/CH_R02_9TV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Джем
+#EXTGRP:Региональные (РФ)
+https://online.jamfm.ru/jam_aacplus?v=1743007755223
+#EXTINF:-1 group-title="Региональные (РФ)",Дзержинск | Нижегородская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R01_DZERZHINSK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Диполь (Тюмень)
+#EXTGRP:Региональные (РФ)
+http://icecast.sibinformburo.cdnvideo.ru:8000/dipolfm
+#EXTINF:-1 group-title="Региональные (РФ)",Документалки и шоу
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=T_xuMk4YpDrxe5e-S4ycnw&e=2097192829
+#EXTINF:-1 group-title="Региональные (РФ)",ДОН 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/72ced5d533f940251e5e4bd5d61f6bc9/index.m3u8?s=ft5-zW7e925PSQeEoBJuTw&e=2097192856
+#EXTINF:-1 group-title="Региональные (РФ)",Дон 24 | Ростов-на-Дону
+#EXTGRP:Региональные (РФ)
+https://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_DON24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Дорамы
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=sAsjqGNc5E_0GSgR60xrSA&e=2096890209
+#EXTINF:-1 group-title="Региональные (РФ)",Дорожное
+#EXTGRP:Региональные (РФ)
+http://emgregion.hostingradio.ru:8064/moscow.dorognoe.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Евразия
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/ce34005d3db841e15eecb7e31749adf6/index.m3u8?s=0ELgFLJCzU3s7uPdSW2DDQ&e=2097192861
+#EXTINF:-1 group-title="Региональные (РФ)",Евразия | Орск
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-orb-htlive.cdn.ngenix.net/hls/CH_R02_EVRAZIY/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Европа Плюс
+#EXTGRP:Региональные (РФ)
+http://europaplus.hostingradio.ru:8014/europaplus320.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Енисей Красноярск
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/5835cd10c04311e400f2ed19b1b2fe8b/index.m3u8?s=h0GtfdabbRVz8jPAMpQOBw&e=2097192863
+#EXTINF:-1 group-title="Региональные (РФ)",Жизнь Глазова | Удмуртская Республика
+#EXTGRP:Региональные (РФ)
+https://yellow.garant.tv/glazov24/stream.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Звездные войны
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=_pBkFIndChRbc6UFZDHSPQ&e=2097192841
+#EXTINF:-1 group-title="Региональные (РФ)",ЗРТК | Забайкальский край
+#EXTGRP:Региональные (РФ)
+https://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_RTKZAB/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Индийские
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9hAEgQVJTbD0hD0vxzRTlw&e=2095678977
+#EXTINF:-1 group-title="Региональные (РФ)",Индийское
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Интерволна (Челябинск)
+#EXTGRP:Региональные (РФ)
+http://online.intervolna.ru:8001/radio192
+#EXTINF:-1 group-title="Региональные (РФ)",Инфо 24 | Курганcкая областьы
+#EXTGRP:Региональные (РФ)
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Искатель
+#EXTGRP:Региональные (РФ)
+http://iskatel.hostingradio.ru:8015/iskatel-128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Истоки
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/503a8ac5ca6d738f05a147764f70215b/index.m3u8?s=UFcObdXgmj-_Y1_UEbQXUg&e=2097192868
+#EXTINF:-1 group-title="Региональные (РФ)",Истоки | Орловская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-orl-htlive.cdn.ngenix.net/hls/CH_R01_ISTOKI/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",К16 Саров | Нижегородская область
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/test/k16/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Кавказ 24 | Ставрополь
+#EXTGRP:Региональные (РФ)
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_KAVKAZ24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Артхаус
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Болливуд
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Док
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Новинки
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Приключения
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Семья
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КАДР Турция
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Калейдоскоп ТВ
+#EXTGRP:Региональные (РФ)
+http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Калина Красная
+#EXTGRP:Региональные (РФ)
+http://icecast-studio21.cdnvideo.ru/KalynaK_1a
+#EXTINF:-1 group-title="Региональные (РФ)",Камчатка 1 | Камчатский край
+#EXTGRP:Региональные (РФ)
+https://s14131.cdn.ngenix.net/hls/CH_R41_KAMCHATKA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Камчатка HD
+#EXTGRP:Региональные (РФ)
+https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_KAMCHATKA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Канада и Австралия
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Каскад | Калининград
+#EXTGRP:Региональные (РФ)
+https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R01_KASKAD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Катунь 24 | Алтайский край
+#EXTGRP:Региональные (РФ)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_KATUN24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Квант (Кемерово)
+#EXTGRP:Региональные (РФ)
+http://radio.rikt.ru:8000/trk-kvant
+#EXTINF:-1 group-title="Региональные (РФ)",Кекс
+#EXTGRP:Региональные (РФ)
+http://listen6.myradio24.com:9000/5390
+#EXTINF:-1 group-title="Региональные (РФ)",Книга
+#EXTGRP:Региональные (РФ)
+http://bookradio.hostingradio.ru:8069/fm
+#EXTINF:-1 group-title="Региональные (РФ)",Колыма Плюс | Магаданская область
+#EXTGRP:Региональные (РФ)
+https://s20441.cdn.ngenix.net/hls/CH_R49_OTT_DV_MGDN_KOLYMA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Колыма-Плюс
+#EXTGRP:Региональные (РФ)
+https://tw2ywfm7jbp.a.trbcdn.net/livemaster/7phjk_live-papd7z4v92.smil/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Комедийные
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=CBh-ML6jsnnUAjTS-UCP7w&e=2097192837
+#EXTINF:-1 group-title="Региональные (РФ)",Коммерсант
+#EXTGRP:Региональные (РФ)
+http://kommersant77.hostingradio.ru:8016/kommersant128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Компот
+#EXTGRP:Региональные (РФ)
+http://s4.radioheart.ru:8023/nonstop
+#EXTINF:-1 group-title="Региональные (РФ)",Комсомольская Правда
+#EXTGRP:Региональные (РФ)
+http://kpradio.hostingradio.ru:8000/128
+#EXTINF:-1 group-title="Региональные (РФ)",Конгресс ТВ
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Красная линия
+#EXTGRP:Региональные (РФ)
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Краснодар (2) | Краснодарский край
+#EXTGRP:Региональные (РФ)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_KRDAR_KRASNODAR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Криминальные
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=ZViWslqB8ymu600ccOT-wQ&e=2097192836
+#EXTINF:-1 group-title="Региональные (РФ)",Крым
+#EXTGRP:Региональные (РФ)
+https://cdn.1tvcrimea.ru/radio.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Крым 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=2xwALHvZxapXXO_J_be2_g&e=2097192847
+#EXTINF:-1 group-title="Региональные (РФ)",Крым 24 | Крым
+#EXTGRP:Региональные (РФ)
+https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",КТВ Луч | Самарская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_KTVLUCH/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Кубань 24 (2) | Краснодарский край
+#EXTGRP:Региональные (РФ)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_OTT_STH_KRDAR_KUBAN24-T/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Кузбасс (Кемерово)
+#EXTGRP:Региональные (РФ)
+http://212.75.194.94:8000/KuzbassFM
+#EXTINF:-1 group-title="Региональные (РФ)",Кунел (Татарстан)
+#EXTGRP:Региональные (РФ)
+http://live.kunelradio.ru:8000/128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Курай (Татарстан)
+#EXTGRP:Региональные (РФ)
+http://av.bimradio.ru:8066/kurai_mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Латиноамериканские
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=quf7T2bOZz0kIetkcigrsg&e=2097192839
+#EXTINF:-1 group-title="Региональные (РФ)",Лен ТВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/dd022de9cc6c8af89409513fa0a6117a/index.m3u8?s=bL4OcyTEGgK0_T40AdfBrg&e=2097192848
+#EXTINF:-1 group-title="Региональные (РФ)",Лен ТВ 24 | Ленинградская область
+#EXTGRP:Региональные (РФ)
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Леопард
+#EXTGRP:Региональные (РФ)
+http://radio-server.imfurry.ru:8000/iceleo192
+#EXTINF:-1 group-title="Региональные (РФ)",Липецк 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=PxMZcpt76COiPH4EwWL3hw&e=2070623508
+#EXTINF:-1 group-title="Региональные (РФ)",Липецкое время
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IOkUTZHoPSqNn0IukRgYNw&e=2070623511
+#EXTINF:-1 group-title="Региональные (РФ)",Липецкое время 24 | Липецкая область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_LVREM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ЛТВ Люберцы
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=cY-CjwEVHcIm6bU38AMKPw&e=2097192852
+#EXTINF:-1 group-title="Региональные (РФ)",Луганск 24
+#EXTGRP:Региональные (РФ)
+https://streaming.televizor-24-tochka.ru/live/29-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Лянтор (Ханты-Мансийск)
+#EXTGRP:Региональные (РФ)
+http://a2.radioheart.ru:8015/admin
+#EXTINF:-1 group-title="Региональные (РФ)",М24 Москва
+#EXTGRP:Региональные (РФ)
+https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Магас
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/15bb032337c7425983757d211713eb7d/index.m3u8?s=4Ut8AGEdk6Ply73MW9EIew&e=2097192866
+#EXTINF:-1 group-title="Региональные (РФ)",Майдан (Казань)
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R05_MAIDAN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Максимум
+#EXTGRP:Региональные (РФ)
+http://maximum.hostingradio.ru/maximum128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Матур (Татарстан/Башкортостан)
+#EXTGRP:Региональные (РФ)
+https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Мелодия (Воронеж)
+#EXTGRP:Региональные (РФ)
+http://icecast.mediaalliance.cdnvideo.ru/mediaalliance
+#EXTINF:-1 group-title="Региональные (РФ)",Мелодрамы
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Милицейская Волна
+#EXTGRP:Региональные (РФ)
+http://radiomv.hostingradio.ru/radiomv256.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",ММТВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=y__ahKC35tDVe8gYuKdScw&e=2097192877
+#EXTINF:-1 group-title="Региональные (РФ)",Модель для сборки
+#EXTGRP:Региональные (РФ)
+http://mds-station.com:8000/mds
+#EXTINF:-1 group-title="Региональные (РФ)",Москва FM
+#EXTGRP:Региональные (РФ)
+http://icecast.vgtrk.cdnvideo.ru/moscowfm128
+#EXTINF:-1 group-title="Региональные (РФ)",Москва Доверие
+#EXTGRP:Региональные (РФ)
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Моя Удмуртия (Ижевск)
+#EXTGRP:Региональные (РФ)
+http://radio.myudm.ru:10010/efir
+#EXTINF:-1 group-title="Региональные (РФ)",Моя Удмуртия | Удмуртская Республика
+#EXTGRP:Региональные (РФ)
+http://rt-vlg-izhsk-htlive.cdn.ngenix.net/hls/CH_R03_MYUDMURTIA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",МТВ Волгоград
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/1839496ed8242ed47f5c540e25d4ba3f/index.m3u8?s=Ml1AD5-MJGpZ3WdjTuRUfQ&e=2097192863
+#EXTINF:-1 group-title="Региональные (РФ)",Мы
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/ee431650738a594119c3516ceda72775/index.m3u8?s=1P_F5KP90EdJW9Og8IEdgw&e=2097192850
+#EXTINF:-1 group-title="Региональные (РФ)",Мы и город | Свердловская область
+#EXTGRP:Региональные (РФ)
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_MIGOR_URAL_KRASN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",МЭТР | Марий Эл
+#EXTGRP:Региональные (РФ)
+http://rt-vlg-yola-htlive.cdn.ngenix.net/hls/CH_R03_METR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",На семи холмах
+#EXTGRP:Региональные (РФ)
+http://emgregion.hostingradio.ru:8064/moscow.radio7.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Наш дом | Пенза
+#EXTGRP:Региональные (РФ)
+http://85.234.33.63/stream/c11.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Наши города | ХМАО-Югра
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NGOR_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НВ (Украина)
+#EXTGRP:Региональные (РФ)
+http://91.218.212.84:8000/radionv.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",НВК Саха (2) | Якутия
+#EXTGRP:Региональные (РФ)
+https://s34351.cdn.ngenix.net/hls/CH_R03_NVC_OTT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Неизвестная Россия
+#EXTGRP:Региональные (РФ)
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Нестандарт
+#EXTGRP:Региональные (РФ)
+http://listen.radionestandart.ru:8200/128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Ника
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=nk4RJbzpd-WY_iOpffMSXw&e=2097192851
+#EXTINF:-1 group-title="Региональные (РФ)",Ника | Калужская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новгородское областное телевидение | Новгородская область
+#EXTGRP:Региональные (РФ)
+http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новогоднее
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новое
+#EXTGRP:Региональные (РФ)
+http://icecast-newradio.cdnvideo.ru/newradio3
+#EXTINF:-1 group-title="Региональные (РФ)",Новое | Казахстан
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/novoetv/nov_tv/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новое время | ХМАО-Югра
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RADUZNYI/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новый Век HD
+#EXTGRP:Региональные (РФ)
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_TAMB_NOVIY_VEK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Новый век | Тамбов
+#EXTGRP:Региональные (РФ)
+https://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_NOVIY_VEK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НСК 49 | Новосибирск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_49CHANNEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НТК | Калмыкия
+#EXTGRP:Региональные (РФ)
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НТМ | Мордовия
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НТС | Иркутская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_RENTVIRK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НТС Ирбит | Свердловская область
+#EXTGRP:Региональные (РФ)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_IRBITVEST_EKT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",НТС Иркутск
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/b4c501ea4129408a3c195f9ae4359c0e/index.m3u8?s=QgC-Vsl2hUUUzDshxopJaA&e=2097192861
+#EXTINF:-1 group-title="Региональные (РФ)",НТС Севастополь
+#EXTGRP:Региональные (РФ)
+https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Обком | Омск
+#EXTGRP:Региональные (РФ)
+https://www.omsk-kprf.ru/hls/stream.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Область 45 | Курганcкая область
+#EXTGRP:Региональные (РФ)
+https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_OBLAST45/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Образ (Нижний Новгород)
+#EXTGRP:Региональные (РФ)
+http://213.177.106.78:8000/;
+#EXTINF:-1 group-title="Региональные (РФ)",Омск ТВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/9927a61345cbec5aac6558f6c5454d61/index.m3u8?s=9LljursQaAxFdR0mnennUQ&e=2070623518
+#EXTINF:-1 group-title="Региональные (РФ)",Омск ТВ | Омск
+#EXTGRP:Региональные (РФ)
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_OMSKTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Орфей
+#EXTGRP:Региональные (РФ)
+http://orfeyfm.hostingradio.ru:8034/orfeyfm192.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Осетия Ирыстон | Владикавказ
+#EXTGRP:Региональные (РФ)
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_IRISTON/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОСН
+#EXTGRP:Региональные (РФ)
+https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТВ | Сахалинская область
+#EXTGRP:Региональные (РФ)
+https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТВ | Свердловская область
+#EXTGRP:Региональные (РФ)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТВ | Челябинск
+#EXTGRP:Региональные (РФ)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТВ Екатеринбург
+#EXTGRP:Региональные (РФ)
+https://vd.obltv.ru/watch/air_hd.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТВ Приморье | Приморский край
+#EXTGRP:Региональные (РФ)
+https://s91030.cdn.ngenix.net/hls/CH_R25_OTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ОТС | Новосибирск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_NSK_OTS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Охотник и рыболов
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488
+#EXTINF:-1 group-title="Региональные (РФ)",ОшТВ | Кыргызстан
+#EXTGRP:Региональные (РФ)
+http://212.42.117.34:8080/hls/OshTV.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Панорама
+#EXTGRP:Региональные (РФ)
+http://listen.teploe.net:8100/6926
+#EXTINF:-1 group-title="Региональные (РФ)",Панорама | Тверская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Первое (Украина)
+#EXTGRP:Региональные (РФ)
+http://195.138.81.134:8000/radio1-256
+#EXTINF:-1 group-title="Региональные (РФ)",Пи
+#EXTGRP:Региональные (РФ)
+http://cdn.pifm.ru/mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Пика
+#EXTGRP:Региональные (РФ)
+https://radio.pika-fm.ru:8443/pika.fm
+#EXTINF:-1 group-title="Региональные (РФ)",Пионер
+#EXTGRP:Региональные (РФ)
+https://listen10.myradio24.com/pionerfm
+#EXTINF:-1 group-title="Региональные (РФ)",По реальным событиям
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Поддержи плейлист на dalink.to/ngrch
+#EXTGRP:Региональные (РФ)
+https://ngrch.github.io/iptv/donate.mp4
+#EXTINF:-1 group-title="Региональные (РФ)",Подростковое
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Православное (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://radio-spb.rusk.ru:8000/stream
+#EXTINF:-1 group-title="Региональные (РФ)",Приключенческие
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=ULPyQ2f3fpN-CGwTV8FzvQ&e=2097192838
+#EXTINF:-1 group-title="Региональные (РФ)",Прима | Красноярск
+#EXTGRP:Региональные (РФ)
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Приморская волна (Артем)
+#EXTGRP:Региональные (РФ)
+http://inhold.org:8000/primvolna-artem
+#EXTINF:-1 group-title="Региональные (РФ)",ПРНК
+#EXTGRP:Региональные (РФ)
+https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Про бизнес
+#EXTGRP:Региональные (РФ)
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Про животных
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Про жизнь | Кемеровская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_PROJIZN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Продвижение
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=ERPT-86kHvPJ8wnGeuv8Lg&e=2097192860
+#EXTINF:-1 group-title="Региональные (РФ)",Продвижение | Астрахань
+#EXTGRP:Региональные (РФ)
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R03_PRO_ASTRAKHAN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Продвижение | Омск
+#EXTGRP:Региональные (РФ)
+http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_PRODVIZHENIE/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Р40 | Ярославская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_RYBINSK40/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Радио Москвы
+#EXTGRP:Региональные (РФ)
+http://icecast.vgtrk.cdnvideo.ru/moscowtalk128
+#EXTINF:-1 group-title="Региональные (РФ)",Радио России (2)
+#EXTGRP:Региональные (РФ)
+http://radio.sevstar.net:8000/radio-rossii
+#EXTINF:-1 group-title="Региональные (РФ)",Радонеж
+#EXTGRP:Региональные (РФ)
+https://icecast-radonezh.cdnvideo.ru/rad128
+#EXTINF:-1 group-title="Региональные (РФ)",РГВК Дагестан
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/fcafa0d358df671e4f7c61ca54c79bea/index.m3u8?s=vcGIQWFGh47OndmFYas--w&e=2097192848
+#EXTINF:-1 group-title="Региональные (РФ)",Ребячья республика (Тюмень)
+#EXTGRP:Региональные (РФ)
+http://live.radio7.su:9000/deti256
+#EXTINF:-1 group-title="Региональные (РФ)",Регион 29 | Архангельск
+#EXTGRP:Региональные (РФ)
+https://rt-nw-arkh-htlive.cdn.ngenix.net/hls/CH_R02_PRAVDASEVERA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Рекорд
+#EXTGRP:Региональные (РФ)
+http://icecast-record.cdnvideo.ru/record
+#EXTINF:-1 group-title="Региональные (РФ)",Рекорд Chill-Out
+#EXTGRP:Региональные (РФ)
+https://hls-01-radiorecord.hostingradio.ru/record-chil/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Рекорд Deep
+#EXTGRP:Региональные (РФ)
+https://hls-01-radiorecord.hostingradio.ru/record-deep/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Рекорд Gold
+#EXTGRP:Региональные (РФ)
+https://hls-01-radiorecord.hostingradio.ru/record-gold/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Репортер 73 | Ульяновск
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-ul-htlive.cdn.ngenix.net/hls/CH_R03_REP73/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",РЖД
+#EXTGRP:Региональные (РФ)
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Рик и Морти
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=kmXLJjh3VgpaL_M8man53A&e=2097192871
+#EXTINF:-1 group-title="Региональные (РФ)",РИМ | Свердловская область
+#EXTGRP:Региональные (РФ)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_RIM_URAL_KURAL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Рифей
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=7e16kFowncLriG9eElNY7g&e=2070623512
+#EXTINF:-1 group-title="Региональные (РФ)",Рифей | Пермь
+#EXTGRP:Региональные (РФ)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Романтика
+#EXTGRP:Региональные (РФ)
+http://23.105.238.4/gpm-romantika495.aacp
+#EXTINF:-1 group-title="Региональные (РФ)",Романтические комедии
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Российские комедии
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Российское
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Россия РТР
+#EXTGRP:Региональные (РФ)
+https://streaming.thestream.cyou/live/211.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",РТВ HD
+#EXTGRP:Региональные (РФ)
+https://e10-ll.facecast.net/rtv/0.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",РТС | Хакасия
+#EXTGRP:Региональные (РФ)
+https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_RTS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Русский панк
+#EXTGRP:Региональные (РФ)
+http://79.120.77.11:8000/punkru
+#EXTINF:-1 group-title="Региональные (РФ)",Русский Север | Вологодская область
+#EXTGRP:Региональные (РФ)
+https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Русское
+#EXTGRP:Региональные (РФ)
+http://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1 group-title="Региональные (РФ)",Русь | Кострома
+#EXTGRP:Региональные (РФ)
+https://rt-ct-kostroma-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_KOSTROMA_RUS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",С1 | Сургут
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_C1_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",С86 | Сургут
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TELEKANAL86/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Салям | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R02_SALYAM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Самара 24 | Самарская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R03_SAMARA24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Самара ГИС | Самарская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_SAMARAGIS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Самарское Губернское (Самара)
+#EXTGRP:Региональные (РФ)
+http://46.20.71.66:8000/fm
+#EXTINF:-1 group-title="Региональные (РФ)",Самотлор Нижневартовск
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/695f0fdefc96b6f7f2b4a311b71f596b/index.m3u8?s=BjTXYMpk35RtIPxXnEOKzA&e=2097192861
+#EXTINF:-1 group-title="Региональные (РФ)",Сампо | Карелия
+#EXTGRP:Региональные (РФ)
+http://rt-nw-pzav-htlive.cdn.ngenix.net/hls/CH_R01_SAMPOTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Сангат
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=Jov-SkwDhZHcTs2ieF2vmw&e=2097192852
+#EXTINF:-1 group-title="Региональные (РФ)",Саратов 24
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/e07fffc5eb21f98a5ade09e825d7095a/index.m3u8?s=tX9WziVdJoZsMgxZPqIVMQ&e=2097192854
+#EXTINF:-1 group-title="Региональные (РФ)",Саратов 24 | Саратовская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Саров 24 HD
+#EXTGRP:Региональные (РФ)
+http://serv30.vintera.tv:8081/sarov/sarov_stream/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Саров 24 | Нижегородская область
+#EXTGRP:Региональные (РФ)
+https://serv30.vintera.tv/sarov/sarov_stream/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Сваты
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Свое | Пермь
+#EXTGRP:Региональные (РФ)
+https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SVOETV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Свое Ставрополь
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=bKt4uDI3D1C9QhS1M_rV1w&e=2097192859
+#EXTINF:-1 group-title="Региональные (РФ)",Седьмое небо (Псков)
+#EXTGRP:Региональные (РФ)
+http://91.201.117.219:8000/stream
+#EXTINF:-1 group-title="Региональные (РФ)",Сейм | Курская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_SEIM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Сектор - 90s
+#EXTGRP:Региональные (РФ)
+http://89.223.45.5:8000/next-160
+#EXTINF:-1 group-title="Региональные (РФ)",Сектор - Progressive
+#EXTGRP:Региональные (РФ)
+http://89.223.45.5:8000/progressive-160
+#EXTINF:-1 group-title="Региональные (РФ)",Сектор - Space
+#EXTGRP:Региональные (РФ)
+http://89.223.45.5:8000/space-160
+#EXTINF:-1 group-title="Региональные (РФ)",Сибирь
+#EXTGRP:Региональные (РФ)
+http://stream.radiosibir.ru:8090/HQ
+#EXTINF:-1 group-title="Региональные (РФ)",Смайл
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
+#EXTINF:-1 group-title="Региональные (РФ)",Сочи 24 | Краснодарский край
+#EXTGRP:Региональные (РФ)
+https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Союзный
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=vbnHdt_1ME7w0ugoljQnjg&e=2093347105
+#EXTINF:-1 group-title="Региональные (РФ)",Спутник (Уфа)
+#EXTGRP:Региональные (РФ)
+http://radio.mediacdn.ru/sputnik_fm.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Старое
+#EXTGRP:Региональные (РФ)
+http://staroeradio.ru:8000/ices128
+#EXTINF:-1 group-title="Региональные (РФ)",Сургут 1
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=KJq4UAPUOVmKgvriXl4Yow&e=2097192846
+#EXTINF:-1 group-title="Региональные (РФ)",Сургут 24 | Сургут
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Сургут 86
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=JyokDm78D06GQcrqz_4zRA&e=2097192845
+#EXTINF:-1 group-title="Региональные (РФ)",Таврия
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/a969ca8279415378bc8abd345fcfded9/index.m3u8?s=zuK80kfbeD6VnAtPkEe3qw&e=2097192849
+#EXTINF:-1 group-title="Региональные (РФ)",Тагил | Свердловская область
+#EXTGRP:Региональные (РФ)
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R04_OTT_TAGILTV_URAL_TAG/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тайна
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490
+#EXTINF:-1 group-title="Региональные (РФ)",Такт 24 | Курская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-kursk-htlive.cdn.ngenix.net/hls/CH_R01_TAKT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тамыр | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R03_TAMYRTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Татарстан 24
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R02_EFIR24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТБВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=MH9G2wDk59In-MuYzFD-8A&e=2097192865
+#EXTINF:-1 group-title="Региональные (РФ)",ТВ-21+ | Мурманск
+#EXTGRP:Региональные (РФ)
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТВ-ИН | Челябинск
+#EXTGRP:Региональные (РФ)
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТВ7 | Хакасия
+#EXTGRP:Региональные (РФ)
+https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тверской проспект | Тверская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_TVERPROSP/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТВК | Красноярск
+#EXTGRP:Региональные (РФ)
+http://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_KRSK_TVK24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Твоё ТВ - Юмор v3
+#EXTGRP:Региональные (РФ)
+https://tvoetv.space/tvoetv_humor/mpegts
+#EXTINF:-1 group-title="Региональные (РФ)",Твоё ТВ HD v1
+#EXTGRP:Региональные (РФ)
+http://tvoetv.space:8080/tvoetv/mpegts?token=MkP9_m4vd1
+#EXTINF:-1 group-title="Региональные (РФ)",Твоё ТВ HD v4
+#EXTGRP:Региональные (РФ)
+https://tvoetv.space/tvoetv/mpegts
+#EXTINF:-1 group-title="Региональные (РФ)",Твоё ТВ HD v7
+#EXTGRP:Региональные (РФ)
+https://tvoetv.space/tvoetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Теледом
+#EXTGRP:Региональные (РФ)
+http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Телемикс | Приморский край
+#EXTGRP:Региональные (РФ)
+https://s91030.cdn.ngenix.net/hls/CH_R25_TMX/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тео ТВ
+#EXTGRP:Региональные (РФ)
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тивиком | Бурятия
+#EXTGRP:Региональные (РФ)
+https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_TIVICOM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТКР | Рязань
+#EXTGRP:Региональные (РФ)
+https://rt-ct-ryaz-htlive.cdn.ngenix.net/hls/CH_R01_TKP/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТМК
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/740503607d216b5d467694a1e8fb39a8/index.m3u8?s=dm6Nqb_P_mvy8bYeZOaa-g&e=2097192858
+#EXTINF:-1 group-title="Региональные (РФ)",ТНВ | Татарстан
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТНР24 | Нижневартовск
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тобольское время | Тюмень
+#EXTGRP:Региональные (РФ)
+http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Толк
+#EXTGRP:Региональные (РФ)
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_TOLK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тольятти 24 | Самарская область
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R01_TOLYTTI24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Томский Благовест (Томск)
+#EXTGRP:Региональные (РФ)
+http://176.65.38.3:8000/;
+#EXTINF:-1 group-title="Региональные (РФ)",Томское время | Томская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_TOMSKVREMIA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тонус
+#EXTGRP:Региональные (РФ)
+http://194.143.148.28:8080/Mir24/mpegts
+#EXTINF:-1 group-title="Региональные (РФ)",ТСТ | Иркутская область
+#EXTGRP:Региональные (РФ)
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R04_TST/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Тува 24 | Тыва
+#EXTGRP:Региональные (РФ)
+http://s93498.cdn.ngenix.net/hls/CH_R01_TUVA24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Туган Тел | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R01_TUGANTEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Турецкие
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=xdPi_9pydUFWtUSM9mDXlw&e=2097192838
+#EXTINF:-1 group-title="Региональные (РФ)",Тюменское время | Тюмень
+#EXTGRP:Региональные (РФ)
+https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",УРАЛ1 | Челябинск
+#EXTGRP:Региональные (РФ)
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Учалы | Башкортостан
+#EXTGRP:Региональные (РФ)
+https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Фантастические
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=AwgdWb4y1wVDpb9u701u2A&e=2097192837
+#EXTINF:-1 group-title="Региональные (РФ)",ФМ-на Дону (Ростов-на-Дону)
+#EXTGRP:Региональные (РФ)
+http://radio.mediacdn.ru/fm_na_donu.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Фэнтези
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=ObNaen1EwL-_0h97xteiEw&e=2097192835
+#EXTINF:-1 group-title="Региональные (РФ)",Хорошего Настроения (Хабаровск)
+#EXTGRP:Региональные (РФ)
+http://188.93.129.110:8000/fm1018
+#EXTINF:-1 group-title="Региональные (РФ)",Царьград
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=IMI9m6TrXbpAFzVtl69n1w&e=2097192864
+#EXTINF:-1 group-title="Региональные (РФ)",Чаваш ЕН | Чувашия
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Че
+#EXTGRP:Региональные (РФ)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Чипльдук
+#EXTGRP:Региональные (РФ)
+http://radio.4duk.ru/4duk256.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Шаян
+#EXTGRP:Региональные (РФ)
+http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Шок (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://spb.radioshock.ru:80/radioshock
+#EXTINF:-1 group-title="Региональные (РФ)",Шоколад
+#EXTGRP:Региональные (РФ)
+http://choco.hostingradio.ru:10010/fm
+#EXTINF:-1 group-title="Региональные (РФ)",Шория (Таштагол)
+#EXTGRP:Региональные (РФ)
+http://193.254.227.55:8000/Radio-LineIn
+#EXTINF:-1 group-title="Региональные (РФ)",Шпионское
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Экранизации
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Экспресс | Пенза
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_EXPRESS/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Экшн
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=T9j2a6h8_cNSDG5h-3oPVw&e=2097192837
+#EXTINF:-1 group-title="Региональные (РФ)",Эльдорадио (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://emgspb.hostingradio.ru/eldoradio128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Эрмитаж (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://hermitage.hostingradio.ru/hermitage128.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Эфир | Татарстан
+#EXTGRP:Региональные (РФ)
+http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Ю
+#EXTGRP:Региональные (РФ)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Юганск | ХМАО-Югра
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_YUGANSK/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Югра
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/360eabf2bf139f0a97b971c4b92d09b6/index.m3u8?s=xzrLA7a3vyzxNvQmUUCYhg&e=2097192847
+#EXTINF:-1 group-title="Региональные (РФ)",Югра | ХМАО-Югра
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_URAL_SUR/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Югра Тревел | Сургут
+#EXTGRP:Региональные (РФ)
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Юлдаш (Уфа)
+#EXTGRP:Региональные (РФ)
+http://radio.mediacdn.ru/uldash.mp3
+#EXTINF:-1 group-title="Региональные (РФ)",Юнитон (Новосибирск)
+#EXTGRP:Региональные (РФ)
+http://online.uniton.ru:8300/RadioUniton192
+#EXTINF:-1 group-title="Региональные (РФ)",Юрган Коми
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=k5ZTlYXrYvjpnlmSuv3P7A&e=2097192864
+#EXTINF:-1 group-title="Региональные (РФ)",ЮТВ | Чувашия
+#EXTGRP:Региональные (РФ)
+https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_UTV/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ЮУРГУ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/f6160b4e48cb32b4d5438c66c83b69dc/index.m3u8?s=60jSLL3FiMyPniziz_mSwQ&e=2097192846
+#EXTINF:-1 group-title="Региональные (РФ)",Якутия 24
+#EXTGRP:Региональные (РФ)
+http://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/tracks-v2a1/mono.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Якутия 24 | Якутия
+#EXTGRP:Региональные (РФ)
+https://s34351.cdn.ngenix.net/hls/CH_R14_YKT/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Ямал
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nLi8JiM-U93nAtcqryZUnw&e=2097192866
+#EXTINF:-1 group-title="Региональные (РФ)",Ямал | Ямало-Ненецкий АО
+#EXTGRP:Региональные (РФ)
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Японское
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ЯсенБит (Санкт-Петербург)
+#EXTGRP:Региональные (РФ)
+http://radio.yasenbit.net:8000/yasenbit192k
 #EXTINF:-1 group-title="Мир / Кино",AMC (1080p)
 #EXTGRP:Мир / Кино
 https://amchls.wns.live/hls/stream.m3u8
