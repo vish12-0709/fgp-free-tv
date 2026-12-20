@@ -1,16 +1,25 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 group-title="РФ / Общие",Вариант | Владимирская область
+#EXTINF:-1 group-title="РФ / Общие",12 Череповец
 #EXTGRP:РФ / Общие
-https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Губерния 33 | Владимирская область
+https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
+#EXTINF:-1 group-title="РФ / Общие",31 канал | Челябинск
 #EXTGRP:РФ / Общие
-https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
+#EXTINF:-1 group-title="РФ / Общие",Архыз 24 Light | Карачаево-Черкесия
+#EXTGRP:РФ / Общие
+http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
+#EXTINF:-1 group-title="РФ / Общие",Архыз 24 | Карачаево-Черкесия
+#EXTGRP:РФ / Общие
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Домашний
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Звезда
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 group-title="РФ / Общие",Интерволна (Челябинск)
+#EXTGRP:РФ / Общие
+http://online.intervolna.ru:8001/radio192
 #EXTINF:-1 group-title="РФ / Общие",КАДР Мир
 #EXTGRP:РФ / Общие
 https://live.antenna-tv.com/kadr-mir/index.m3u8
@@ -26,12 +35,6 @@ https://bl.rutube.ru/livestream/31bd9a668e5dfe5feddb988c96c0998c/index.m3u8?s=H4
 #EXTINF:-1 group-title="РФ / Общие",Мир Белогорья | Белгородская область
 #EXTGRP:РФ / Общие
 https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_MIR_BLG/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ННТВ
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146
-#EXTINF:-1 group-title="РФ / Общие",ННТВ | Нижегородская область
-#EXTGRP:РФ / Общие
-https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
 #EXTINF:-1 group-title="РФ / Общие",НТВ HD
 #EXTGRP:РФ / Общие
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
@@ -44,6 +47,9 @@ http://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="РФ / Общие",НТВ Стиль
 #EXTGRP:РФ / Общие
 http://cdn2.ntv.ru/th_style/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="РФ / Общие",ОТВ | Челябинск
+#EXTGRP:РФ / Общие
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ОТР
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
@@ -89,9 +95,6 @@ https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_KLGR_ROSSIA1/variant.
 #EXTINF:-1 group-title="РФ / Общие",Россия К
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Смотри
-#EXTGRP:РФ / Общие
-https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=VPDnqFxViU_MBBChUm26uA&e=2097192875
 #EXTINF:-1 group-title="РФ / Общие",Солнце
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
@@ -107,21 +110,24 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",Суббота
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",Супергерои
+#EXTINF:-1 group-title="РФ / Общие",ТВ-ИН | Челябинск
 #EXTGRP:РФ / Общие
-https://live.antenna-tv.com/supergeroi/index.m3u8
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ТВ3
 #EXTGRP:РФ / Общие
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 #EXTINF:-1 group-title="РФ / Общие",ТНТ HD
 #EXTGRP:РФ / Общие
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
-#EXTINF:-1 group-title="РФ / Общие",ТНТ4
+#EXTINF:-1 group-title="РФ / Общие",УРАЛ1 | Челябинск
 #EXTGRP:РФ / Общие
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 group-title="РФ / Общие",ЯПервый | Ярославская область
+http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
+#EXTINF:-1 group-title="РФ / Общие",Че
 #EXTGRP:РФ / Общие
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 group-title="РФ / Общие",Ю
+#EXTGRP:РФ / Общие
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
 #EXTINF:-1 group-title="Беларусь",HIPHOPBY (Беларусь)
 #EXTGRP:Беларусь
 http://online.hiphop.by:9000/8000
@@ -791,18 +797,12 @@ https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",12 канал | Омск
 #EXTGRP:Региональные (РФ)
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",12 Череповец
-#EXTGRP:Региональные (РФ)
-https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=6LcSIrNzlP2JtqdreRvZnw&e=2097192870
 #EXTINF:-1 group-title="Региональные (РФ)",2 (Хабаровск)
 #EXTGRP:Региональные (РФ)
 http://212.19.18.133:8000/stream
 #EXTINF:-1 group-title="Региональные (РФ)",3 (Омск)
 #EXTGRP:Региональные (РФ)
 http://81.23.194.18:8010/radio3.mp3
-#EXTINF:-1 group-title="Региональные (РФ)",31 канал | Челябинск
-#EXTGRP:Региональные (РФ)
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_31TVK_CHEL/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",4 Екатеринбург
 #EXTGRP:Региональные (РФ)
 https://bl.rutube.ru/livestream/c6f66b644424c117f41e48062719ceed/index.m3u8?s=Wnh3wL2YwGJKpi2P6wcjYA&e=2097192848
@@ -971,12 +971,6 @@ https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Армия (Украина)
 #EXTGRP:Региональные (РФ)
 http://212.26.132.129:8000/ArmyFM
-#EXTINF:-1 group-title="Региональные (РФ)",Архыз 24 Light | Карачаево-Черкесия
-#EXTGRP:Региональные (РФ)
-http://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_CHERKS_ARKHIZ24LITE/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",Архыз 24 | Карачаево-Черкесия
-#EXTGRP:Региональные (РФ)
-https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Астрахань 24 | Астрахань
 #EXTGRP:Региональные (РФ)
 https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
@@ -1049,6 +1043,9 @@ http://buu.hostingradio.ru:8005/radio
 #EXTINF:-1 group-title="Региональные (РФ)",Ваня
 #EXTGRP:Региональные (РФ)
 https://stream-msk-17.ott.tricolor.tv/dtv/id954_MSKSG-PVR-1--radio_vanya/01/plst.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",Вариант | Владимирская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_VARIANT_V/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Вектор | Свердловская область
 #EXTGRP:Региональные (РФ)
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VEKTOR/variant.m3u8
@@ -1157,6 +1154,9 @@ https://stream-msk-17.ott.tricolor.tv/dtv/id963_MSKSG-PVR-1--Grad_Petrov/01/plst
 #EXTINF:-1 group-title="Региональные (РФ)",Губерния 33
 #EXTGRP:Региональные (РФ)
 https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=ASiS67uH5J5_TC5QiTGufQ&e=2097192858
+#EXTINF:-1 group-title="Региональные (РФ)",Губерния 33 | Владимирская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA33/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Губерния | Хабаровский край
 #EXTGRP:Региональные (РФ)
 https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
@@ -1223,9 +1223,6 @@ https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=9h
 #EXTINF:-1 group-title="Региональные (РФ)",Индийское
 #EXTGRP:Региональные (РФ)
 https://live.antenna-tv.com/indiyskoe/index.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",Интерволна (Челябинск)
-#EXTGRP:Региональные (РФ)
-http://online.intervolna.ru:8001/radio192
 #EXTINF:-1 group-title="Региональные (РФ)",Инфо 24 | Курганcкая областьы
 #EXTGRP:Региональные (РФ)
 https://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SHINFO_URAL_KRG/variant.m3u8
@@ -1460,6 +1457,12 @@ https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=nk
 #EXTINF:-1 group-title="Региональные (РФ)",Ника | Калужская область
 #EXTGRP:Региональные (РФ)
 https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ННТВ
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/333f94ef9af118c0ac51006243053e07/index.m3u8?s=3gXZnzCU0PlAynGXw7urtg&e=2096112146
+#EXTINF:-1 group-title="Региональные (РФ)",ННТВ | Нижегородская область
+#EXTGRP:Региональные (РФ)
+https://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Новгородское областное телевидение | Новгородская область
 #EXTGRP:Региональные (РФ)
 http://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8
@@ -1532,9 +1535,6 @@ https://s14553.cdn.ngenix.net/hls/CH_R65_OTT_DV_SLIN_OTV_SLIN/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",ОТВ | Свердловская область
 #EXTGRP:Региональные (РФ)
 https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",ОТВ | Челябинск
-#EXTGRP:Региональные (РФ)
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_CHEL/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",ОТВ Екатеринбург
 #EXTGRP:Региональные (РФ)
 https://vd.obltv.ru/watch/air_hd.m3u8
@@ -1763,6 +1763,9 @@ http://stream.radiosibir.ru:8090/HQ
 #EXTINF:-1 group-title="Региональные (РФ)",Смайл
 #EXTGRP:Региональные (РФ)
 https://bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=u5w2WvxzjiE9JBeCX06rEg&e=2096976043
+#EXTINF:-1 group-title="Региональные (РФ)",Смотри
+#EXTGRP:Региональные (РФ)
+https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=VPDnqFxViU_MBBChUm26uA&e=2097192875
 #EXTINF:-1 group-title="Региональные (РФ)",Сочи 24 | Краснодарский край
 #EXTGRP:Региональные (РФ)
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
@@ -1775,6 +1778,9 @@ http://radio.mediacdn.ru/sputnik_fm.mp3
 #EXTINF:-1 group-title="Региональные (РФ)",Старое
 #EXTGRP:Региональные (РФ)
 http://staroeradio.ru:8000/ices128
+#EXTINF:-1 group-title="Региональные (РФ)",Супергерои
+#EXTGRP:Региональные (РФ)
+https://live.antenna-tv.com/supergeroi/index.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Сургут 1
 #EXTGRP:Региональные (РФ)
 https://bl.rutube.ru/livestream/7a35d5186515db85144d86900ebe1daf/index.m3u8?s=KJq4UAPUOVmKgvriXl4Yow&e=2097192846
@@ -1808,9 +1814,6 @@ https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=MH
 #EXTINF:-1 group-title="Региональные (РФ)",ТВ-21+ | Мурманск
 #EXTGRP:Региональные (РФ)
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",ТВ-ИН | Челябинск
-#EXTGRP:Региональные (РФ)
-https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_TVIN_MAGN/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",ТВ7 | Хакасия
 #EXTGRP:Региональные (РФ)
 https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
@@ -1856,6 +1859,9 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_TNVT/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",ТНР24 | Нижневартовск
 #EXTGRP:Региональные (РФ)
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TNR24/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ТНТ4
+#EXTGRP:Региональные (РФ)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Тобольское время | Тюмень
 #EXTGRP:Региональные (РФ)
 http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TOBOLSKOEVREMYA/variant.m3u8
@@ -1889,9 +1895,6 @@ https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=xd
 #EXTINF:-1 group-title="Региональные (РФ)",Тюменское время | Тюмень
 #EXTGRP:Региональные (РФ)
 https://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TUMVR_URAL_TUM/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",УРАЛ1 | Челябинск
-#EXTGRP:Региональные (РФ)
-http://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R02_OTT_URAL1/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Учалы | Башкортостан
 #EXTGRP:Региональные (РФ)
 https://s45177.cdn.ngenix.net/hls/CH_R02_UCHALYTV/variant.m3u8
@@ -1913,9 +1916,6 @@ https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=IM
 #EXTINF:-1 group-title="Региональные (РФ)",Чаваш ЕН | Чувашия
 #EXTGRP:Региональные (РФ)
 https://rt-vlg-chr-htlive.cdn.ngenix.net/hls/CH_R01_NATIONALTV/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",Че
-#EXTGRP:Региональные (РФ)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Чипльдук
 #EXTGRP:Региональные (РФ)
 http://radio.4duk.ru/4duk256.mp3
@@ -1952,9 +1952,6 @@ http://hermitage.hostingradio.ru/hermitage128.mp3
 #EXTINF:-1 group-title="Региональные (РФ)",Эфир | Татарстан
 #EXTGRP:Региональные (РФ)
 http://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8
-#EXTINF:-1 group-title="Региональные (РФ)",Ю
-#EXTGRP:Региональные (РФ)
-https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Юганск | ХМАО-Югра
 #EXTGRP:Региональные (РФ)
 https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_YUGANSK/variant.m3u8
@@ -1994,6 +1991,9 @@ https://bl.rutube.ru/livestream/c0de1d61969a7fbdf6c68ca0b8a67769/index.m3u8?s=nL
 #EXTINF:-1 group-title="Региональные (РФ)",Ямал | Ямало-Ненецкий АО
 #EXTGRP:Региональные (РФ)
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
+#EXTINF:-1 group-title="Региональные (РФ)",ЯПервый | Ярославская область
+#EXTGRP:Региональные (РФ)
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_YARL_NTM/variant.m3u8
 #EXTINF:-1 group-title="Региональные (РФ)",Японское
 #EXTGRP:Региональные (РФ)
 https://live.antenna-tv.com/yaponskoe/index.m3u8
