@@ -71,12 +71,6 @@ https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Русскоязычные",Muzyka Kino [Not 24/7]
 #EXTGRP:Русскоязычные
 https://kino-1.catcast.tv/content/37739/index.m3u8
-#EXTINF:-1 group-title="Русскоязычные",NTV (Brazil) (720p)
-#EXTGRP:Русскоязычные
-https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
-#EXTINF:-1 group-title="Русскоязычные",NTV UAE HD (720p)
-#EXTGRP:Русскоязычные
-https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 group-title="Русскоязычные",Radio 1 (Russia) (720p) [Geo-blocked]
 #EXTGRP:Русскоязычные
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
@@ -131,9 +125,6 @@ http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1 group-title="Русскоязычные",Telecafe (Russia) (720p)
 #EXTGRP:Русскоязычные
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-#EXTINF:-1 group-title="Русскоязычные",TNT Sports Premium ArgentinaHD (1080p)
-#EXTGRP:Русскоязычные
-http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 group-title="Русскоязычные",TV1000 Russian Kino Global
 #EXTGRP:Русскоязычные
 http://213.91.179.28:8000/play/a0bx
@@ -1361,6 +1352,12 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 group-title="Мир / Зарубежные",NTK 21 [Geo-blocked]
 #EXTGRP:Мир / Зарубежные
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",NTV (Brazil) (720p)
+#EXTGRP:Мир / Зарубежные
+https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
+#EXTINF:-1 group-title="Мир / Зарубежные",NTV UAE HD (720p)
+#EXTGRP:Мир / Зарубежные
+https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",NuView TV (360p)
 #EXTGRP:Мир / Зарубежные
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
@@ -2858,6 +2855,9 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 #EXTINF:-1 group-title="Спорт (Мир)",TF1 (1080p)
 #EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="Спорт (Мир)",TNT Sports Premium ArgentinaHD (1080p)
+#EXTGRP:Спорт (Мир)
+http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 group-title="Спорт (Мир)",Trace Sport Stars (1080p)
 #EXTGRP:Спорт (Мир)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
