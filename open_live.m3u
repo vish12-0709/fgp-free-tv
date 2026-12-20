@@ -1,4 +1,46 @@
 #EXTM3U url-tvg="https://iptvx.one"
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA 2000s Movies
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Adventure
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Cartoons
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Detective
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Disaster Movies
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Epics & Legends
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Fantasy
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Horror Comedy
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Mafia & Gangsters
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Martial Arts
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Monsters & Zombies
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA New Releases
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA War
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",ANTENNA Westerns
+#EXTGRP:Русскоязычные
+https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 group-title="Русскоязычные",Cartoon Classics (Russia)
 #EXTGRP:Русскоязычные
 http://88.218.242.237:8001/Cartoon_Classics
@@ -14,9 +56,27 @@ https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3
 #EXTINF:-1 group-title="Русскоязычные",DW Russian (1080p)
 #EXTGRP:Русскоязычные
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:-1 group-title="Русскоязычные",FilmUADrama
+#EXTGRP:Русскоязычные
+https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Русскоязычные",First Music Channel Russia (1080p)
 #EXTGRP:Русскоязычные
 http://rtmp.one.by:2300
+#EXTINF:-1 group-title="Русскоязычные",Kino 1 [Not 24/7]
+#EXTGRP:Русскоязычные
+http://kino-1.catcast.tv/content/38617/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",Kinoseriya (576p)
+#EXTGRP:Русскоязычные
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 group-title="Русскоязычные",Muzyka Kino [Not 24/7]
+#EXTGRP:Русскоязычные
+https://kino-1.catcast.tv/content/37739/index.m3u8
+#EXTINF:-1 group-title="Русскоязычные",NTV (Brazil) (720p)
+#EXTGRP:Русскоязычные
+https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
+#EXTINF:-1 group-title="Русскоязычные",NTV UAE HD (720p)
+#EXTGRP:Русскоязычные
+https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 group-title="Русскоязычные",Radio 1 (Russia) (720p) [Geo-blocked]
 #EXTGRP:Русскоязычные
 https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8
@@ -71,6 +131,9 @@ http://86.57.147.236/HLS/ctvby/playlist.m3u8
 #EXTINF:-1 group-title="Русскоязычные",Telecafe (Russia) (720p)
 #EXTGRP:Русскоязычные
 https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
+#EXTINF:-1 group-title="Русскоязычные",TNT Sports Premium ArgentinaHD (1080p)
+#EXTGRP:Русскоязычные
+http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 group-title="Русскоязычные",TV1000 Russian Kino Global
 #EXTGRP:Русскоязычные
 http://213.91.179.28:8000/play/a0bx
@@ -83,9 +146,6 @@ https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 #EXTINF:-1 group-title="Детские (Мир)",A+ Kids
 #EXTGRP:Детские (Мир)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Детские (Мир)",ANTENNA Cartoons
-#EXTGRP:Детские (Мир)
-https://live.antenna-tv.com/multfilmy/index.m3u8
 #EXTINF:-1 group-title="Детские (Мир)",Baby Shark TV (1080p)
 #EXTGRP:Детские (Мир)
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
@@ -239,24 +299,12 @@ https://amchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Кино (Мир)",AMC en Espanol (1080p)
 #EXTGRP:Кино (Мир)
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="Кино (Мир)",ANTENNA 2000s Movies
-#EXTGRP:Кино (Мир)
-https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 group-title="Кино (Мир)",ANTENNA Disaster Movies
-#EXTGRP:Кино (Мир)
-https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 group-title="Кино (Мир)",ANTENNA Horror Comedy
-#EXTGRP:Кино (Мир)
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
 #EXTINF:-1 group-title="Кино (Мир)",AXN Spin (576i)
 #EXTGRP:Кино (Мир)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
 #EXTINF:-1 group-title="Кино (Мир)",AXN White (United States) Czech Republic
 #EXTGRP:Кино (Мир)
 http://88.212.15.50/live/test_white/playlist.m3u8
-#EXTINF:-1 group-title="Кино (Мир)",FilmUADrama
-#EXTGRP:Кино (Мир)
-https://dash2.antik.sk/live/test_film_drama_atktv/playlist.m3u8
 #EXTINF:-1 group-title="Кино (Мир)",FreeTV Comedy
 #EXTGRP:Кино (Мир)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
@@ -404,36 +452,6 @@ https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Antena Stars HD (1080i)
 #EXTGRP:Мир / Зарубежные
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Adventure
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Detective
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Epics & Legends
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Fantasy
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Mafia & Gangsters
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/mafiya/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Martial Arts
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Monsters & Zombies
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/monstry/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA New Releases
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA War
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/voennye/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",ANTENNA Westerns
-#EXTGRP:Мир / Зарубежные
-https://live.antenna-tv.com/vesterny/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Antenne Kaernten (720p)
 #EXTGRP:Мир / Зарубежные
 https://60efd7a2b4d02.streamlock.net/a_kaernten/ngrp:livestream_all/playlist.m3u8
@@ -1016,12 +1034,6 @@ https://cdn.pishow.tv/ott/live/243/master.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",KiKA (1080p) [Not 24/7]
 #EXTGRP:Мир / Зарубежные
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Kino 1 [Not 24/7]
-#EXTGRP:Мир / Зарубежные
-http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Kinoseriya (576p)
-#EXTGRP:Мир / Зарубежные
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Мир / Зарубежные",Kiss Kiss Napoli TV (720p)
 #EXTGRP:Мир / Зарубежные
 https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8
@@ -1286,9 +1298,6 @@ https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",Muzyka 1 [Not 24/7]
 #EXTGRP:Мир / Зарубежные
 https://kino-1.catcast.tv/content/37745/index.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",Muzyka Kino [Not 24/7]
-#EXTGRP:Мир / Зарубежные
-https://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",MWD Variety (720p) [Not 24/7]
 #EXTGRP:Мир / Зарубежные
 http://203.81.84.130/hls/mwd_variety/index.m3u8
@@ -1352,12 +1361,6 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 group-title="Мир / Зарубежные",NTK 21 [Geo-blocked]
 #EXTGRP:Мир / Зарубежные
 https://s97982.cdn.ngenix.net/hls/CH_R79_OTT_DV_HVSK_NTK/variant.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",NTV (Brazil) (720p)
-#EXTGRP:Мир / Зарубежные
-https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
-#EXTINF:-1 group-title="Мир / Зарубежные",NTV UAE HD (720p)
-#EXTGRP:Мир / Зарубежные
-https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 #EXTINF:-1 group-title="Мир / Зарубежные",NuView TV (360p)
 #EXTGRP:Мир / Зарубежные
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
@@ -2855,9 +2858,6 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 #EXTINF:-1 group-title="Спорт (Мир)",TF1 (1080p)
 #EXTGRP:Спорт (Мир)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="Спорт (Мир)",TNT Sports Premium ArgentinaHD (1080p)
-#EXTGRP:Спорт (Мир)
-http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 group-title="Спорт (Мир)",Trace Sport Stars (1080p)
 #EXTGRP:Спорт (Мир)
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
